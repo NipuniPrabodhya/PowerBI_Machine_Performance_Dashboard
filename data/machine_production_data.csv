@@ -1,0 +1,1081 @@
+﻿Record_ID,Date,Machine_ID,Machine_Type,Production_Line,Shift,Planned_Time_Min,Runtime_Min,Downtime_Min,Target_Quantity,Actual_Quantity,Defect_Quantity,Energy_kWh,Average_RPM,Downtime_Reason
+1,1/1/2026,M01,Sewing Machine,Line A,Morning,480,362,118,535,356,7,9.88,1713,Mechanical Failure
+2,1/1/2026,M01,Sewing Machine,Line A,Evening,480,379,101,490,316,7,10.96,1577,Mechanical Failure
+3,1/1/2026,M01,Sewing Machine,Line A,Night,480,446,34,482,397,6,11.36,1685,Changeover
+4,1/1/2026,M02,Sewing Machine,Line A,Morning,480,425,55,509,399,7,11.81,1576,Mechanical Failure
+5,1/1/2026,M02,Sewing Machine,Line A,Evening,480,472,8,474,391,5,11.73,1726,None
+6,1/1/2026,M02,Sewing Machine,Line A,Night,480,476,4,444,355,6,11.88,1638,None
+7,1/1/2026,M03,Molding Machine,Line B,Morning,480,473,7,352,302,5,25.12,1274,None
+8,1/1/2026,M03,Molding Machine,Line B,Evening,480,479,1,346,324,5,24.71,1161,None
+9,1/1/2026,M03,Molding Machine,Line B,Night,480,473,7,333,277,6,22.4,1167,None
+10,1/1/2026,M04,Molding Machine,Line B,Morning,480,437,43,333,252,6,20.59,1186,Material Shortage
+11,1/1/2026,M04,Molding Machine,Line B,Evening,480,476,4,319,283,5,21.02,1143,None
+12,1/1/2026,M04,Molding Machine,Line B,Night,480,470,10,305,243,5,23.76,1063,None
+13,1/1/2026,M05,Conveyor,Line C,Morning,480,408,72,636,483,4,6.98,907,Material Shortage
+14,1/1/2026,M05,Conveyor,Line C,Evening,480,420,60,612,457,3,7.06,840,Electrical Fault
+15,1/1/2026,M05,Conveyor,Line C,Night,480,431,49,577,395,6,6.9,803,Material Shortage
+16,1/1/2026,M06,Assembly Machine,Line C,Morning,480,473,7,432,404,5,18.04,1434,None
+17,1/1/2026,M06,Assembly Machine,Line C,Evening,480,461,19,401,321,6,16.63,1337,Operator Delay
+18,1/1/2026,M06,Assembly Machine,Line C,Night,480,474,6,397,332,5,16.01,1317,None
+19,1/2/2026,M01,Sewing Machine,Line A,Morning,480,447,33,526,424,6,11.84,1741,Quality Check
+20,1/2/2026,M01,Sewing Machine,Line A,Evening,480,437,43,490,376,5,11.61,1777,Material Shortage
+21,1/2/2026,M01,Sewing Machine,Line A,Night,480,453,27,482,365,6,12.34,1502,Electrical Fault
+22,1/2/2026,M02,Sewing Machine,Line A,Morning,480,457,23,492,439,5,12.25,1695,Operator Delay
+23,1/2/2026,M02,Sewing Machine,Line A,Evening,480,390,90,494,314,5,9.86,1537,Electrical Fault
+24,1/2/2026,M02,Sewing Machine,Line A,Night,480,423,57,466,319,5,11.73,1549,Material Shortage
+25,1/2/2026,M03,Molding Machine,Line B,Morning,480,330,150,368,198,5,17.4,1119,Mechanical Failure
+26,1/2/2026,M03,Molding Machine,Line B,Evening,480,442,38,343,292,6,21.36,1169,Changeover
+27,1/2/2026,M03,Molding Machine,Line B,Night,480,470,10,330,281,5,22.86,1103,None
+28,1/2/2026,M04,Molding Machine,Line B,Morning,480,460,20,341,262,5,20.54,1139,Material Shortage
+29,1/2/2026,M04,Molding Machine,Line B,Evening,480,451,29,327,274,7,22.55,1127,Changeover
+30,1/2/2026,M04,Molding Machine,Line B,Night,480,424,56,302,223,5,21.01,1077,Operator Delay
+31,1/2/2026,M05,Conveyor,Line C,Morning,480,440,40,631,499,4,7.79,916,Operator Delay
+32,1/2/2026,M05,Conveyor,Line C,Evening,480,471,9,593,544,5,7.7,831,None
+33,1/2/2026,M05,Conveyor,Line C,Night,480,420,60,561,399,8,7.15,740,Mechanical Failure
+34,1/2/2026,M06,Assembly Machine,Line C,Morning,480,469,11,433,413,5,16.03,1403,None
+35,1/2/2026,M06,Assembly Machine,Line C,Evening,480,469,11,404,373,4,16.44,1374,None
+36,1/2/2026,M06,Assembly Machine,Line C,Night,480,478,2,400,318,6,17.18,1277,None
+37,1/3/2026,M01,Sewing Machine,Line A,Morning,480,477,3,508,479,6,12.42,1805,None
+38,1/3/2026,M01,Sewing Machine,Line A,Evening,480,450,30,475,371,4,12.84,1607,Electrical Fault
+39,1/3/2026,M01,Sewing Machine,Line A,Night,480,407,73,470,343,6,11.1,1646,Planned Maintenance
+40,1/3/2026,M02,Sewing Machine,Line A,Morning,480,390,90,491,342,7,11.23,1597,Mechanical Failure
+41,1/3/2026,M02,Sewing Machine,Line A,Evening,480,454,26,463,340,5,11.63,1634,Electrical Fault
+42,1/3/2026,M02,Sewing Machine,Line A,Night,480,471,9,434,360,7,12.34,1609,None
+43,1/3/2026,M03,Molding Machine,Line B,Morning,480,425,55,352,267,5,22.18,1160,Electrical Fault
+44,1/3/2026,M03,Molding Machine,Line B,Evening,480,480,0,334,312,7,24.56,1195,None
+45,1/3/2026,M03,Molding Machine,Line B,Night,480,448,32,327,266,7,22.42,1125,Operator Delay
+46,1/3/2026,M04,Molding Machine,Line B,Morning,480,480,0,327,294,7,23.76,1179,None
+47,1/3/2026,M04,Molding Machine,Line B,Evening,480,476,4,324,304,5,21.38,1123,None
+48,1/3/2026,M04,Molding Machine,Line B,Night,480,472,8,296,255,6,23.76,1038,None
+49,1/3/2026,M05,Conveyor,Line C,Morning,480,439,41,585,516,5,7.1,873,Changeover
+50,1/3/2026,M05,Conveyor,Line C,Evening,480,394,86,584,408,6,6.47,825,Mechanical Failure
+51,1/3/2026,M05,Conveyor,Line C,Night,480,428,52,554,390,5,7.55,818,Planned Maintenance
+52,1/3/2026,M06,Assembly Machine,Line C,Morning,480,479,1,408,356,5,17.02,1471,None
+53,1/3/2026,M06,Assembly Machine,Line C,Evening,480,452,28,390,323,4,16.56,1433,Operator Delay
+54,1/3/2026,M06,Assembly Machine,Line C,Night,480,436,44,382,272,7,16.92,1196,Mechanical Failure
+55,1/4/2026,M01,Sewing Machine,Line A,Morning,480,468,12,517,461,4,12.89,1830,None
+56,1/4/2026,M01,Sewing Machine,Line A,Evening,480,430,50,471,367,4,12.57,1756,Changeover
+57,1/4/2026,M01,Sewing Machine,Line A,Night,480,405,75,463,300,4,11.69,1528,Electrical Fault
+58,1/4/2026,M02,Sewing Machine,Line A,Morning,480,450,30,489,376,5,12.25,1568,Electrical Fault
+59,1/4/2026,M02,Sewing Machine,Line A,Evening,480,471,9,453,403,6,12.63,1630,None
+60,1/4/2026,M02,Sewing Machine,Line A,Night,480,456,24,442,323,7,12.46,1616,Material Shortage
+61,1/4/2026,M03,Molding Machine,Line B,Morning,480,410,70,355,268,5,21.34,1283,Planned Maintenance
+62,1/4/2026,M03,Molding Machine,Line B,Evening,480,452,28,329,271,6,24.22,1192,Operator Delay
+63,1/4/2026,M03,Molding Machine,Line B,Night,480,404,76,310,224,4,19.48,1125,Planned Maintenance
+64,1/4/2026,M04,Molding Machine,Line B,Morning,480,441,39,331,283,4,20.5,1180,Changeover
+65,1/4/2026,M04,Molding Machine,Line B,Evening,480,343,137,326,182,4,17,1069,Mechanical Failure
+66,1/4/2026,M04,Molding Machine,Line B,Night,480,469,11,301,244,5,21.48,1033,None
+67,1/4/2026,M05,Conveyor,Line C,Morning,480,472,8,584,507,4,7.61,869,None
+68,1/4/2026,M05,Conveyor,Line C,Evening,480,410,70,574,424,3,6.79,839,Material Shortage
+69,1/4/2026,M05,Conveyor,Line C,Night,480,477,3,535,461,6,8.47,818,None
+70,1/4/2026,M06,Assembly Machine,Line C,Morning,480,469,11,420,387,6,17.37,1466,None
+71,1/4/2026,M06,Assembly Machine,Line C,Evening,480,421,59,393,290,5,15.27,1354,Planned Maintenance
+72,1/4/2026,M06,Assembly Machine,Line C,Night,480,339,141,376,214,6,12.23,1285,Mechanical Failure
+73,1/5/2026,M01,Sewing Machine,Line A,Morning,480,432,48,508,416,9,12.6,1682,Mechanical Failure
+74,1/5/2026,M01,Sewing Machine,Line A,Evening,480,445,35,505,435,5,11.82,1707,Planned Maintenance
+75,1/5/2026,M01,Sewing Machine,Line A,Night,480,443,37,486,358,6,12.85,1551,Electrical Fault
+76,1/5/2026,M02,Sewing Machine,Line A,Morning,480,469,11,500,456,6,11.64,1760,None
+77,1/5/2026,M02,Sewing Machine,Line A,Evening,480,474,6,479,429,7,12.16,1656,None
+78,1/5/2026,M02,Sewing Machine,Line A,Night,480,428,52,467,334,6,11.13,1589,Planned Maintenance
+79,1/5/2026,M03,Molding Machine,Line B,Morning,480,432,48,368,277,5,23.04,1168,Mechanical Failure
+80,1/5/2026,M03,Molding Machine,Line B,Evening,480,446,34,345,295,6,21.28,1184,Planned Maintenance
+81,1/5/2026,M03,Molding Machine,Line B,Night,480,440,40,331,271,7,21.16,1122,Quality Check
+82,1/5/2026,M04,Molding Machine,Line B,Morning,480,430,50,335,262,6,20.74,1151,Changeover
+83,1/5/2026,M04,Molding Machine,Line B,Evening,480,390,90,324,224,5,18.16,1028,Mechanical Failure
+84,1/5/2026,M04,Molding Machine,Line B,Night,480,474,6,319,258,6,21.53,1041,None
+85,1/5/2026,M05,Conveyor,Line C,Morning,480,472,8,610,558,4,7.76,883,None
+86,1/5/2026,M05,Conveyor,Line C,Evening,480,470,10,579,480,4,7.91,882,None
+87,1/5/2026,M05,Conveyor,Line C,Night,480,476,4,569,466,7,7.95,805,None
+88,1/5/2026,M06,Assembly Machine,Line C,Morning,480,430,50,423,318,7,15.5,1340,Mechanical Failure
+89,1/5/2026,M06,Assembly Machine,Line C,Evening,480,474,6,416,378,5,18.04,1429,None
+90,1/5/2026,M06,Assembly Machine,Line C,Night,480,474,6,385,313,5,16.53,1296,None
+91,1/6/2026,M01,Sewing Machine,Line A,Morning,480,444,36,534,454,6,11.53,1789,Operator Delay
+92,1/6/2026,M01,Sewing Machine,Line A,Evening,480,430,50,493,383,5,12.57,1766,Changeover
+93,1/6/2026,M01,Sewing Machine,Line A,Night,480,433,47,467,345,5,11.44,1654,Changeover
+94,1/6/2026,M02,Sewing Machine,Line A,Morning,480,471,9,511,438,5,11.72,1718,None
+95,1/6/2026,M02,Sewing Machine,Line A,Evening,480,468,12,473,427,6,12.08,1728,None
+96,1/6/2026,M02,Sewing Machine,Line A,Night,480,411,69,448,320,6,10.21,1593,Planned Maintenance
+97,1/6/2026,M03,Molding Machine,Line B,Morning,480,394,86,361,276,6,20.98,1137,Mechanical Failure
+98,1/6/2026,M03,Molding Machine,Line B,Evening,480,480,0,338,291,6,24.81,1171,None
+99,1/6/2026,M03,Molding Machine,Line B,Night,480,469,11,324,253,4,22.78,1120,None
+100,1/6/2026,M04,Molding Machine,Line B,Morning,480,472,8,335,291,5,22.91,1139,None
+101,1/6/2026,M04,Molding Machine,Line B,Evening,480,480,0,321,270,5,23.16,1105,None
+102,1/6/2026,M04,Molding Machine,Line B,Night,480,477,3,312,275,6,22.64,1073,None
+103,1/6/2026,M05,Conveyor,Line C,Morning,480,471,9,621,602,6,7.61,910,None
+104,1/6/2026,M05,Conveyor,Line C,Evening,480,476,4,602,531,5,7.81,887,None
+105,1/6/2026,M05,Conveyor,Line C,Night,480,441,39,558,411,4,7.41,818,Planned Maintenance
+106,1/6/2026,M06,Assembly Machine,Line C,Morning,480,421,59,428,347,6,15.21,1456,Planned Maintenance
+107,1/6/2026,M06,Assembly Machine,Line C,Evening,480,407,73,421,322,8,15.64,1302,Mechanical Failure
+108,1/6/2026,M06,Assembly Machine,Line C,Night,480,472,8,388,322,7,16.95,1320,None
+109,1/7/2026,M01,Sewing Machine,Line A,Morning,480,470,10,527,460,5,12.54,1751,None
+110,1/7/2026,M01,Sewing Machine,Line A,Evening,480,405,75,493,364,3,11.16,1687,Material Shortage
+111,1/7/2026,M01,Sewing Machine,Line A,Night,480,475,5,477,410,8,12.15,1625,None
+112,1/7/2026,M02,Sewing Machine,Line A,Morning,480,476,4,486,450,5,12.79,1689,None
+113,1/7/2026,M02,Sewing Machine,Line A,Evening,480,477,3,476,445,6,12.83,1654,None
+114,1/7/2026,M02,Sewing Machine,Line A,Night,480,404,76,447,295,4,10.27,1568,Electrical Fault
+115,1/7/2026,M03,Molding Machine,Line B,Morning,480,470,10,362,306,5,23.6,1269,None
+116,1/7/2026,M03,Molding Machine,Line B,Evening,480,471,9,349,315,6,25.01,1197,None
+117,1/7/2026,M03,Molding Machine,Line B,Night,480,476,4,319,282,8,24.28,1120,None
+118,1/7/2026,M04,Molding Machine,Line B,Morning,480,474,6,341,304,6,20.94,1183,None
+119,1/7/2026,M04,Molding Machine,Line B,Evening,480,471,9,317,276,6,21.26,1140,None
+120,1/7/2026,M04,Molding Machine,Line B,Night,480,441,39,310,226,5,20.77,1069,Quality Check
+121,1/7/2026,M05,Conveyor,Line C,Morning,480,469,11,634,601,4,8.08,895,None
+122,1/7/2026,M05,Conveyor,Line C,Evening,480,477,3,584,534,5,7.62,875,None
+123,1/7/2026,M05,Conveyor,Line C,Night,480,473,7,555,439,6,7.54,840,None
+124,1/7/2026,M06,Assembly Machine,Line C,Morning,480,467,13,421,369,8,15.93,1433,Quality Check
+125,1/7/2026,M06,Assembly Machine,Line C,Evening,480,444,36,407,325,6,15.54,1347,Material Shortage
+126,1/7/2026,M06,Assembly Machine,Line C,Night,480,386,94,385,234,6,13.63,1224,Mechanical Failure
+127,1/8/2026,M01,Sewing Machine,Line A,Morning,480,390,90,511,364,3,10.46,1597,Electrical Fault
+128,1/8/2026,M01,Sewing Machine,Line A,Evening,480,407,73,488,347,5,11.03,1623,Electrical Fault
+129,1/8/2026,M01,Sewing Machine,Line A,Night,480,416,64,476,331,7,12.14,1545,Mechanical Failure
+130,1/8/2026,M02,Sewing Machine,Line A,Morning,480,364,116,498,325,6,9.26,1574,Mechanical Failure
+131,1/8/2026,M02,Sewing Machine,Line A,Evening,480,468,12,488,431,7,12.53,1667,None
+132,1/8/2026,M02,Sewing Machine,Line A,Night,480,470,10,442,365,6,11.55,1612,None
+133,1/8/2026,M03,Molding Machine,Line B,Morning,480,344,136,350,216,5,17.12,1180,Mechanical Failure
+134,1/8/2026,M03,Molding Machine,Line B,Evening,480,424,56,345,288,5,20.51,1198,Planned Maintenance
+135,1/8/2026,M03,Molding Machine,Line B,Night,480,394,86,327,214,5,21.09,1119,Planned Maintenance
+136,1/8/2026,M04,Molding Machine,Line B,Morning,480,369,111,335,217,4,18.16,1086,Mechanical Failure
+137,1/8/2026,M04,Molding Machine,Line B,Evening,480,479,1,327,308,6,23.66,1091,None
+138,1/8/2026,M04,Molding Machine,Line B,Night,480,380,100,301,184,3,17.14,992,Electrical Fault
+139,1/8/2026,M05,Conveyor,Line C,Morning,480,437,43,617,518,5,7.83,875,Operator Delay
+140,1/8/2026,M05,Conveyor,Line C,Evening,480,469,11,579,507,5,8.02,883,None
+141,1/8/2026,M05,Conveyor,Line C,Night,480,418,62,573,447,6,6.85,817,Planned Maintenance
+142,1/8/2026,M06,Assembly Machine,Line C,Morning,480,423,57,421,325,5,14.37,1468,Planned Maintenance
+143,1/8/2026,M06,Assembly Machine,Line C,Evening,480,449,31,419,370,9,16.52,1349,Quality Check
+144,1/8/2026,M06,Assembly Machine,Line C,Night,480,443,37,389,275,6,16.68,1285,Material Shortage
+145,1/9/2026,M01,Sewing Machine,Line A,Morning,480,474,6,520,502,7,12.6,1847,None
+146,1/9/2026,M01,Sewing Machine,Line A,Evening,480,471,9,500,434,5,12.36,1719,None
+147,1/9/2026,M01,Sewing Machine,Line A,Night,480,475,5,485,413,6,12.47,1635,None
+148,1/9/2026,M02,Sewing Machine,Line A,Morning,480,477,3,501,477,7,12.62,1724,None
+149,1/9/2026,M02,Sewing Machine,Line A,Evening,480,472,8,474,417,5,12.89,1649,None
+150,1/9/2026,M02,Sewing Machine,Line A,Night,480,468,12,451,369,8,11.49,1619,None
+151,1/9/2026,M03,Molding Machine,Line B,Morning,480,469,11,354,314,7,23.48,1273,None
+152,1/9/2026,M03,Molding Machine,Line B,Evening,480,474,6,356,307,6,23.62,1165,None
+153,1/9/2026,M03,Molding Machine,Line B,Night,480,451,29,321,242,7,23.13,1135,Material Shortage
+154,1/9/2026,M04,Molding Machine,Line B,Morning,480,479,1,336,319,7,24.04,1213,None
+155,1/9/2026,M04,Molding Machine,Line B,Evening,480,447,33,333,292,7,21,1134,Changeover
+156,1/9/2026,M04,Molding Machine,Line B,Night,480,470,10,314,270,5,20.87,1096,None
+157,1/9/2026,M05,Conveyor,Line C,Morning,480,463,17,633,556,4,7.33,880,Material Shortage
+158,1/9/2026,M05,Conveyor,Line C,Evening,480,455,25,601,494,4,7.8,875,Material Shortage
+159,1/9/2026,M05,Conveyor,Line C,Night,480,450,30,556,437,6,7.22,810,Material Shortage
+160,1/9/2026,M06,Assembly Machine,Line C,Morning,480,469,11,439,422,7,16.83,1396,None
+161,1/9/2026,M06,Assembly Machine,Line C,Evening,480,478,2,424,363,6,16.8,1340,None
+162,1/9/2026,M06,Assembly Machine,Line C,Night,480,474,6,389,341,5,16.16,1346,None
+163,1/10/2026,M01,Sewing Machine,Line A,Morning,480,468,12,496,466,5,13.51,1833,None
+164,1/10/2026,M01,Sewing Machine,Line A,Evening,480,360,120,474,297,6,10.03,1626,Mechanical Failure
+165,1/10/2026,M01,Sewing Machine,Line A,Night,480,479,1,471,379,6,13.89,1663,None
+166,1/10/2026,M02,Sewing Machine,Line A,Morning,480,468,12,496,437,6,13.08,1739,None
+167,1/10/2026,M02,Sewing Machine,Line A,Evening,480,350,130,457,300,5,9,1605,Mechanical Failure
+168,1/10/2026,M02,Sewing Machine,Line A,Night,480,468,12,440,338,7,12.62,1616,None
+169,1/10/2026,M03,Molding Machine,Line B,Morning,480,355,125,350,231,4,18.99,1177,Mechanical Failure
+170,1/10/2026,M03,Molding Machine,Line B,Evening,480,439,41,341,261,4,23.03,1160,Operator Delay
+171,1/10/2026,M03,Molding Machine,Line B,Night,480,471,9,309,248,6,23.5,1142,None
+172,1/10/2026,M04,Molding Machine,Line B,Morning,480,355,125,333,223,7,17.6,1124,Mechanical Failure
+173,1/10/2026,M04,Molding Machine,Line B,Evening,480,442,38,311,270,8,20.86,1091,Quality Check
+174,1/10/2026,M04,Molding Machine,Line B,Night,480,427,53,303,239,5,20.31,1066,Planned Maintenance
+175,1/10/2026,M05,Conveyor,Line C,Morning,480,470,10,602,564,5,8.31,866,None
+176,1/10/2026,M05,Conveyor,Line C,Evening,480,480,0,591,531,4,8.59,839,None
+177,1/10/2026,M05,Conveyor,Line C,Night,480,446,34,557,382,4,7.45,779,Electrical Fault
+178,1/10/2026,M06,Assembly Machine,Line C,Morning,480,429,51,406,328,6,15.99,1332,Mechanical Failure
+179,1/10/2026,M06,Assembly Machine,Line C,Evening,480,413,67,395,287,4,15.48,1341,Material Shortage
+180,1/10/2026,M06,Assembly Machine,Line C,Night,480,389,91,385,252,5,13.74,1176,Electrical Fault
+181,1/11/2026,M01,Sewing Machine,Line A,Morning,480,469,11,510,492,7,12.73,1756,None
+182,1/11/2026,M01,Sewing Machine,Line A,Evening,480,471,9,487,437,4,12.39,1688,None
+183,1/11/2026,M01,Sewing Machine,Line A,Night,480,426,54,458,327,4,10.98,1617,Planned Maintenance
+184,1/11/2026,M02,Sewing Machine,Line A,Morning,480,476,4,496,442,5,12.99,1793,None
+185,1/11/2026,M02,Sewing Machine,Line A,Evening,480,477,3,475,392,5,12.48,1703,None
+186,1/11/2026,M02,Sewing Machine,Line A,Night,480,460,20,447,381,8,12.89,1543,Quality Check
+187,1/11/2026,M03,Molding Machine,Line B,Morning,480,480,0,355,321,7,24.45,1283,None
+188,1/11/2026,M03,Molding Machine,Line B,Evening,480,441,39,337,267,6,20.98,1195,Quality Check
+189,1/11/2026,M03,Molding Machine,Line B,Night,480,386,94,323,201,7,18.65,1046,Mechanical Failure
+190,1/11/2026,M04,Molding Machine,Line B,Morning,480,441,39,329,285,7,21.6,1213,Changeover
+191,1/11/2026,M04,Molding Machine,Line B,Evening,480,433,47,314,234,5,21.02,1095,Planned Maintenance
+192,1/11/2026,M04,Molding Machine,Line B,Night,480,461,19,305,251,6,22.38,1098,Quality Check
+193,1/11/2026,M05,Conveyor,Line C,Morning,480,441,39,589,515,5,7.02,882,Changeover
+194,1/11/2026,M05,Conveyor,Line C,Evening,480,475,5,590,498,4,7.49,877,None
+195,1/11/2026,M05,Conveyor,Line C,Night,480,476,4,544,468,6,8.2,800,None
+196,1/11/2026,M06,Assembly Machine,Line C,Morning,480,475,5,429,387,5,17.1,1451,None
+197,1/11/2026,M06,Assembly Machine,Line C,Evening,480,449,31,399,323,5,15.89,1384,Operator Delay
+198,1/11/2026,M06,Assembly Machine,Line C,Night,480,437,43,389,291,4,15.35,1352,Material Shortage
+199,1/12/2026,M01,Sewing Machine,Line A,Morning,480,430,50,534,456,5,12.5,1742,Planned Maintenance
+200,1/12/2026,M01,Sewing Machine,Line A,Evening,480,477,3,502,461,6,13.6,1740,None
+201,1/12/2026,M01,Sewing Machine,Line A,Night,480,469,11,470,411,8,13.42,1653,None
+202,1/12/2026,M02,Sewing Machine,Line A,Morning,480,418,62,489,395,6,10.37,1637,Electrical Fault
+203,1/12/2026,M02,Sewing Machine,Line A,Evening,480,470,10,483,399,5,12.01,1640,None
+204,1/12/2026,M02,Sewing Machine,Line A,Night,480,407,73,451,318,5,11.19,1615,Material Shortage
+205,1/12/2026,M03,Molding Machine,Line B,Morning,480,478,2,356,327,6,24.28,1241,None
+206,1/12/2026,M03,Molding Machine,Line B,Evening,480,474,6,338,286,6,22.9,1162,None
+207,1/12/2026,M03,Molding Machine,Line B,Night,480,475,5,326,270,7,23.47,1165,None
+208,1/12/2026,M04,Molding Machine,Line B,Morning,480,416,64,349,286,7,20.41,1201,Material Shortage
+209,1/12/2026,M04,Molding Machine,Line B,Evening,480,480,0,336,319,6,23.68,1156,None
+210,1/12/2026,M04,Molding Machine,Line B,Night,480,380,100,303,194,5,19.32,967,Mechanical Failure
+211,1/12/2026,M05,Conveyor,Line C,Morning,480,470,10,613,585,4,8.1,888,None
+212,1/12/2026,M05,Conveyor,Line C,Evening,480,411,69,578,432,3,7.36,875,Material Shortage
+213,1/12/2026,M05,Conveyor,Line C,Night,480,447,33,553,446,6,7.47,800,Changeover
+214,1/12/2026,M06,Assembly Machine,Line C,Morning,480,469,11,421,373,4,16.37,1414,None
+215,1/12/2026,M06,Assembly Machine,Line C,Evening,480,440,40,420,313,5,15.55,1302,Electrical Fault
+216,1/12/2026,M06,Assembly Machine,Line C,Night,480,471,9,397,327,7,16.29,1269,None
+217,1/13/2026,M01,Sewing Machine,Line A,Morning,480,476,4,533,471,6,12.26,1748,None
+218,1/13/2026,M01,Sewing Machine,Line A,Evening,480,420,60,489,385,5,10.77,1712,Planned Maintenance
+219,1/13/2026,M01,Sewing Machine,Line A,Night,480,475,5,484,406,6,13.26,1625,None
+220,1/13/2026,M02,Sewing Machine,Line A,Morning,480,475,5,497,429,5,13.19,1730,None
+221,1/13/2026,M02,Sewing Machine,Line A,Evening,480,470,10,488,429,7,11.56,1640,None
+222,1/13/2026,M02,Sewing Machine,Line A,Night,480,470,10,446,385,8,12.63,1538,None
+223,1/13/2026,M03,Molding Machine,Line B,Morning,480,453,27,351,325,6,23.26,1246,Operator Delay
+224,1/13/2026,M03,Molding Machine,Line B,Evening,480,478,2,338,303,6,22.89,1154,None
+225,1/13/2026,M03,Molding Machine,Line B,Night,480,346,134,332,198,6,17.63,1095,Mechanical Failure
+226,1/13/2026,M04,Molding Machine,Line B,Morning,480,439,41,335,279,5,20.28,1169,Material Shortage
+227,1/13/2026,M04,Molding Machine,Line B,Evening,480,478,2,329,306,6,23.68,1111,None
+228,1/13/2026,M04,Molding Machine,Line B,Night,480,478,2,315,275,6,23.92,1057,None
+229,1/13/2026,M05,Conveyor,Line C,Morning,480,426,54,637,514,4,6.88,825,Electrical Fault
+230,1/13/2026,M05,Conveyor,Line C,Evening,480,470,10,603,498,5,8.32,846,None
+231,1/13/2026,M05,Conveyor,Line C,Night,480,439,41,563,425,6,6.97,842,Operator Delay
+232,1/13/2026,M06,Assembly Machine,Line C,Morning,480,480,0,436,421,7,17.11,1493,None
+233,1/13/2026,M06,Assembly Machine,Line C,Evening,480,475,5,417,380,6,16.85,1394,None
+234,1/13/2026,M06,Assembly Machine,Line C,Night,480,471,9,391,305,6,17.29,1340,None
+235,1/14/2026,M01,Sewing Machine,Line A,Morning,480,469,11,529,498,4,13.03,1819,None
+236,1/14/2026,M01,Sewing Machine,Line A,Evening,480,442,38,494,411,7,12.92,1737,Quality Check
+237,1/14/2026,M01,Sewing Machine,Line A,Night,480,479,1,481,422,7,12.68,1622,None
+238,1/14/2026,M02,Sewing Machine,Line A,Morning,480,473,7,497,478,8,12.87,1693,None
+239,1/14/2026,M02,Sewing Machine,Line A,Evening,480,430,50,468,386,7,10.54,1675,Changeover
+240,1/14/2026,M02,Sewing Machine,Line A,Night,480,426,54,458,322,5,10.56,1530,Planned Maintenance
+241,1/14/2026,M03,Molding Machine,Line B,Morning,480,470,10,354,321,7,23,1247,None
+242,1/14/2026,M03,Molding Machine,Line B,Evening,480,448,32,341,288,6,22.19,1198,Operator Delay
+243,1/14/2026,M03,Molding Machine,Line B,Night,480,393,87,326,231,5,19.9,1170,Planned Maintenance
+244,1/14/2026,M04,Molding Machine,Line B,Morning,480,470,10,330,300,6,23.78,1201,None
+245,1/14/2026,M04,Molding Machine,Line B,Evening,480,472,8,328,288,6,22.27,1130,None
+246,1/14/2026,M04,Molding Machine,Line B,Night,480,437,43,301,223,5,19.94,1097,Quality Check
+247,1/14/2026,M05,Conveyor,Line C,Morning,480,462,18,615,480,4,7.84,891,Material Shortage
+248,1/14/2026,M05,Conveyor,Line C,Evening,480,458,22,603,511,8,7.25,855,Quality Check
+249,1/14/2026,M05,Conveyor,Line C,Night,480,470,10,558,443,4,8.19,836,None
+250,1/14/2026,M06,Assembly Machine,Line C,Morning,480,475,5,437,394,7,18.03,1397,None
+251,1/14/2026,M06,Assembly Machine,Line C,Evening,480,469,11,403,372,4,17.34,1425,None
+252,1/14/2026,M06,Assembly Machine,Line C,Night,480,424,56,381,300,6,14.93,1275,Changeover
+253,1/15/2026,M01,Sewing Machine,Line A,Morning,480,419,61,522,393,6,11.24,1812,Material Shortage
+254,1/15/2026,M01,Sewing Machine,Line A,Evening,480,436,44,505,393,7,12.46,1610,Mechanical Failure
+255,1/15/2026,M01,Sewing Machine,Line A,Night,480,477,3,481,405,6,12.85,1597,None
+256,1/15/2026,M02,Sewing Machine,Line A,Morning,480,473,7,513,464,7,13.09,1786,None
+257,1/15/2026,M02,Sewing Machine,Line A,Evening,480,351,129,474,306,6,9.28,1589,Mechanical Failure
+258,1/15/2026,M02,Sewing Machine,Line A,Night,480,477,3,453,382,8,12.7,1559,None
+259,1/15/2026,M03,Molding Machine,Line B,Morning,480,423,57,362,277,5,22.07,1213,Material Shortage
+260,1/15/2026,M03,Molding Machine,Line B,Evening,480,427,53,343,264,4,22.1,1219,Material Shortage
+261,1/15/2026,M03,Molding Machine,Line B,Night,480,439,41,324,228,6,22.94,1081,Electrical Fault
+262,1/15/2026,M04,Molding Machine,Line B,Morning,480,472,8,347,332,6,21.2,1214,None
+263,1/15/2026,M04,Molding Machine,Line B,Evening,480,439,41,321,259,5,20.23,1106,Material Shortage
+264,1/15/2026,M04,Molding Machine,Line B,Night,480,434,46,313,228,5,19.17,1060,Operator Delay
+265,1/15/2026,M05,Conveyor,Line C,Morning,480,480,0,629,596,4,8.12,909,None
+266,1/15/2026,M05,Conveyor,Line C,Evening,480,471,9,611,505,4,7.88,861,None
+267,1/15/2026,M05,Conveyor,Line C,Night,480,423,57,580,424,6,7.03,840,Changeover
+268,1/15/2026,M06,Assembly Machine,Line C,Morning,480,468,12,420,388,7,17.85,1461,None
+269,1/15/2026,M06,Assembly Machine,Line C,Evening,480,447,33,415,344,6,15.85,1341,Changeover
+270,1/15/2026,M06,Assembly Machine,Line C,Night,480,430,50,390,298,6,15.98,1276,Planned Maintenance
+271,1/16/2026,M01,Sewing Machine,Line A,Morning,480,408,72,513,363,3,11.17,1746,Material Shortage
+272,1/16/2026,M01,Sewing Machine,Line A,Evening,480,469,11,497,431,4,12.19,1765,None
+273,1/16/2026,M01,Sewing Machine,Line A,Night,480,428,52,483,364,6,12.45,1583,Changeover
+274,1/16/2026,M02,Sewing Machine,Line A,Morning,480,476,4,499,465,5,13.18,1734,None
+275,1/16/2026,M02,Sewing Machine,Line A,Evening,480,353,127,482,298,7,9.69,1615,Mechanical Failure
+276,1/16/2026,M02,Sewing Machine,Line A,Night,480,451,29,449,355,8,11.15,1639,Operator Delay
+277,1/16/2026,M03,Molding Machine,Line B,Morning,480,470,10,352,302,5,24.26,1235,None
+278,1/16/2026,M03,Molding Machine,Line B,Evening,480,401,79,355,264,8,20.57,1115,Mechanical Failure
+279,1/16/2026,M03,Molding Machine,Line B,Night,480,478,2,335,285,6,24.68,1110,None
+280,1/16/2026,M04,Molding Machine,Line B,Morning,480,469,11,344,311,6,21.69,1213,None
+281,1/16/2026,M04,Molding Machine,Line B,Evening,480,424,56,336,273,8,19.96,1092,Mechanical Failure
+282,1/16/2026,M04,Molding Machine,Line B,Night,480,476,4,302,252,6,21.21,1078,None
+283,1/16/2026,M05,Conveyor,Line C,Morning,480,404,76,623,473,8,7.58,827,Mechanical Failure
+284,1/16/2026,M05,Conveyor,Line C,Evening,480,413,67,590,460,3,7.14,851,Material Shortage
+285,1/16/2026,M05,Conveyor,Line C,Night,480,438,42,572,469,8,7.61,815,Quality Check
+286,1/16/2026,M06,Assembly Machine,Line C,Morning,480,410,70,426,315,5,13.92,1451,Material Shortage
+287,1/16/2026,M06,Assembly Machine,Line C,Evening,480,474,6,414,346,6,17.53,1377,None
+288,1/16/2026,M06,Assembly Machine,Line C,Night,480,473,7,381,330,8,16.24,1319,None
+289,1/17/2026,M01,Sewing Machine,Line A,Morning,480,412,68,498,405,4,11.86,1746,Planned Maintenance
+290,1/17/2026,M01,Sewing Machine,Line A,Evening,480,472,8,480,424,4,12.15,1709,None
+291,1/17/2026,M01,Sewing Machine,Line A,Night,480,473,7,453,397,5,12.33,1654,None
+292,1/17/2026,M02,Sewing Machine,Line A,Morning,480,364,116,481,323,6,10.28,1653,Mechanical Failure
+293,1/17/2026,M02,Sewing Machine,Line A,Evening,480,470,10,459,403,7,11.89,1653,None
+294,1/17/2026,M02,Sewing Machine,Line A,Night,480,443,37,447,372,6,11.95,1600,Changeover
+295,1/17/2026,M03,Molding Machine,Line B,Morning,480,480,0,341,298,4,23.61,1201,None
+296,1/17/2026,M03,Molding Machine,Line B,Evening,480,450,30,335,272,7,21.85,1229,Quality Check
+297,1/17/2026,M03,Molding Machine,Line B,Night,480,474,6,319,257,6,22.58,1170,None
+298,1/17/2026,M04,Molding Machine,Line B,Morning,480,456,24,339,298,8,21.32,1191,Quality Check
+299,1/17/2026,M04,Molding Machine,Line B,Evening,480,477,3,318,274,5,23.89,1094,None
+300,1/17/2026,M04,Molding Machine,Line B,Night,480,394,86,292,208,5,19.68,1075,Planned Maintenance
+301,1/17/2026,M05,Conveyor,Line C,Morning,480,474,6,586,542,4,8.11,919,None
+302,1/17/2026,M05,Conveyor,Line C,Evening,480,428,52,580,436,4,7.62,865,Material Shortage
+303,1/17/2026,M05,Conveyor,Line C,Night,480,476,4,560,442,6,7.8,804,None
+304,1/17/2026,M06,Assembly Machine,Line C,Morning,480,470,10,421,400,7,16.06,1417,None
+305,1/17/2026,M06,Assembly Machine,Line C,Evening,480,430,50,412,338,4,14.6,1357,Changeover
+306,1/17/2026,M06,Assembly Machine,Line C,Night,480,458,22,386,327,7,16.76,1273,Quality Check
+307,1/18/2026,M01,Sewing Machine,Line A,Morning,480,469,11,515,435,5,11.94,1754,None
+308,1/18/2026,M01,Sewing Machine,Line A,Evening,480,468,12,497,447,7,13,1691,None
+309,1/18/2026,M01,Sewing Machine,Line A,Night,480,432,48,470,379,7,11.54,1635,Operator Delay
+310,1/18/2026,M02,Sewing Machine,Line A,Morning,480,431,49,491,391,4,10.66,1784,Changeover
+311,1/18/2026,M02,Sewing Machine,Line A,Evening,480,475,5,479,413,7,13.33,1650,None
+312,1/18/2026,M02,Sewing Machine,Line A,Night,480,435,45,449,362,8,11.47,1543,Planned Maintenance
+313,1/18/2026,M03,Molding Machine,Line B,Morning,480,472,8,346,322,7,24.6,1202,None
+314,1/18/2026,M03,Molding Machine,Line B,Evening,480,440,40,344,296,5,22.56,1219,Changeover
+315,1/18/2026,M03,Molding Machine,Line B,Night,480,462,18,321,255,6,22.36,1138,Operator Delay
+316,1/18/2026,M04,Molding Machine,Line B,Morning,480,444,36,326,246,5,21.66,1211,Material Shortage
+317,1/18/2026,M04,Molding Machine,Line B,Evening,480,463,17,316,263,4,22.7,1138,Material Shortage
+318,1/18/2026,M04,Molding Machine,Line B,Night,480,451,29,293,228,7,22.07,1101,Quality Check
+319,1/18/2026,M05,Conveyor,Line C,Morning,480,461,19,590,514,5,7.88,874,Operator Delay
+320,1/18/2026,M05,Conveyor,Line C,Evening,480,444,36,575,469,4,7.08,837,Material Shortage
+321,1/18/2026,M05,Conveyor,Line C,Night,480,476,4,542,483,5,8.23,839,None
+322,1/18/2026,M06,Assembly Machine,Line C,Morning,480,477,3,413,369,7,16.72,1400,None
+323,1/18/2026,M06,Assembly Machine,Line C,Evening,480,454,26,410,353,4,15.25,1430,Changeover
+324,1/18/2026,M06,Assembly Machine,Line C,Night,480,470,10,391,315,5,16.06,1311,None
+325,1/19/2026,M01,Sewing Machine,Line A,Morning,480,476,4,532,474,5,13.86,1846,None
+326,1/19/2026,M01,Sewing Machine,Line A,Evening,480,431,49,505,365,5,12.98,1602,Mechanical Failure
+327,1/19/2026,M01,Sewing Machine,Line A,Night,480,461,19,459,379,8,12.1,1636,Quality Check
+328,1/19/2026,M02,Sewing Machine,Line A,Morning,480,428,52,496,380,7,10.65,1709,Material Shortage
+329,1/19/2026,M02,Sewing Machine,Line A,Evening,480,472,8,480,405,7,13.27,1633,None
+330,1/19/2026,M02,Sewing Machine,Line A,Night,480,414,66,456,297,6,11.17,1637,Material Shortage
+331,1/19/2026,M03,Molding Machine,Line B,Morning,480,477,3,367,321,6,25.43,1202,None
+332,1/19/2026,M03,Molding Machine,Line B,Evening,480,442,38,341,276,5,22.67,1200,Operator Delay
+333,1/19/2026,M03,Molding Machine,Line B,Night,480,472,8,325,253,7,23.09,1156,None
+334,1/19/2026,M04,Molding Machine,Line B,Morning,480,449,31,342,281,7,21.99,1148,Material Shortage
+335,1/19/2026,M04,Molding Machine,Line B,Evening,480,477,3,334,287,5,22.09,1136,None
+336,1/19/2026,M04,Molding Machine,Line B,Night,480,479,1,301,246,7,24.09,1083,None
+337,1/19/2026,M05,Conveyor,Line C,Morning,480,478,2,617,552,4,7.61,866,None
+338,1/19/2026,M05,Conveyor,Line C,Evening,480,438,42,602,466,4,7.38,871,Changeover
+339,1/19/2026,M05,Conveyor,Line C,Night,480,412,68,579,417,5,7.27,832,Material Shortage
+340,1/19/2026,M06,Assembly Machine,Line C,Morning,480,468,12,419,382,5,15.73,1463,None
+341,1/19/2026,M06,Assembly Machine,Line C,Evening,480,474,6,424,397,6,17,1344,None
+342,1/19/2026,M06,Assembly Machine,Line C,Night,480,454,26,387,290,6,17.08,1339,Changeover
+343,1/20/2026,M01,Sewing Machine,Line A,Morning,480,478,2,518,488,6,13.49,1785,None
+344,1/20/2026,M01,Sewing Machine,Line A,Evening,480,414,66,495,367,4,11.65,1689,Material Shortage
+345,1/20/2026,M01,Sewing Machine,Line A,Night,480,391,89,486,308,7,11.32,1463,Mechanical Failure
+346,1/20/2026,M02,Sewing Machine,Line A,Morning,480,365,115,504,355,7,9.66,1679,Mechanical Failure
+347,1/20/2026,M02,Sewing Machine,Line A,Evening,480,478,2,492,424,5,12.06,1651,None
+348,1/20/2026,M02,Sewing Machine,Line A,Night,480,471,9,442,340,5,11.93,1531,None
+349,1/20/2026,M03,Molding Machine,Line B,Morning,480,476,4,358,329,7,24.62,1207,None
+350,1/20/2026,M03,Molding Machine,Line B,Evening,480,471,9,345,308,4,24.41,1174,None
+351,1/20/2026,M03,Molding Machine,Line B,Night,480,439,41,319,231,6,22.83,1154,Material Shortage
+352,1/20/2026,M04,Molding Machine,Line B,Morning,480,465,15,338,315,10,22.67,1196,Quality Check
+353,1/20/2026,M04,Molding Machine,Line B,Evening,480,472,8,332,297,5,20.97,1093,None
+354,1/20/2026,M04,Molding Machine,Line B,Night,480,474,6,309,269,8,22.5,1057,None
+355,1/20/2026,M05,Conveyor,Line C,Morning,480,439,41,617,552,4,7,893,Planned Maintenance
+356,1/20/2026,M05,Conveyor,Line C,Evening,480,468,12,609,550,9,7.67,852,Quality Check
+357,1/20/2026,M05,Conveyor,Line C,Night,480,477,3,557,468,5,8.38,804,None
+358,1/20/2026,M06,Assembly Machine,Line C,Morning,480,435,45,442,371,6,15.98,1449,Planned Maintenance
+359,1/20/2026,M06,Assembly Machine,Line C,Evening,480,477,3,414,369,7,15.94,1377,None
+360,1/20/2026,M06,Assembly Machine,Line C,Night,480,436,44,387,286,7,15.32,1351,Planned Maintenance
+361,1/21/2026,M01,Sewing Machine,Line A,Morning,480,473,7,521,463,5,13.45,1752,None
+362,1/21/2026,M01,Sewing Machine,Line A,Evening,480,475,5,513,462,6,13.02,1705,None
+363,1/21/2026,M01,Sewing Machine,Line A,Night,480,475,5,474,376,7,12.59,1619,None
+364,1/21/2026,M02,Sewing Machine,Line A,Morning,480,425,55,490,424,7,11.84,1734,Changeover
+365,1/21/2026,M02,Sewing Machine,Line A,Evening,480,475,5,483,418,7,12.74,1617,None
+366,1/21/2026,M02,Sewing Machine,Line A,Night,480,457,23,461,351,6,12.36,1575,Operator Delay
+367,1/21/2026,M03,Molding Machine,Line B,Morning,480,420,60,366,251,5,23.15,1166,Mechanical Failure
+368,1/21/2026,M03,Molding Machine,Line B,Evening,480,471,9,353,294,6,22.54,1194,None
+369,1/21/2026,M03,Molding Machine,Line B,Night,480,443,37,324,241,8,22.1,1137,Quality Check
+370,1/21/2026,M04,Molding Machine,Line B,Morning,480,403,77,335,253,4,19.22,1049,Electrical Fault
+371,1/21/2026,M04,Molding Machine,Line B,Evening,480,471,9,318,270,4,22.5,1149,None
+372,1/21/2026,M04,Molding Machine,Line B,Night,480,440,40,313,247,7,19.6,1081,Operator Delay
+373,1/21/2026,M05,Conveyor,Line C,Morning,480,446,34,603,530,4,7.57,915,Planned Maintenance
+374,1/21/2026,M05,Conveyor,Line C,Evening,480,470,10,588,534,4,8.41,832,None
+375,1/21/2026,M05,Conveyor,Line C,Night,480,407,73,554,374,4,7.13,811,Electrical Fault
+376,1/21/2026,M06,Assembly Machine,Line C,Morning,480,471,9,425,390,5,17.8,1451,None
+377,1/21/2026,M06,Assembly Machine,Line C,Evening,480,462,18,423,380,7,15.72,1382,Quality Check
+378,1/21/2026,M06,Assembly Machine,Line C,Night,480,477,3,381,334,5,18.2,1282,None
+379,1/22/2026,M01,Sewing Machine,Line A,Morning,480,473,7,505,489,7,13.6,1784,None
+380,1/22/2026,M01,Sewing Machine,Line A,Evening,480,478,2,506,453,6,12.55,1701,None
+381,1/22/2026,M01,Sewing Machine,Line A,Night,480,414,66,474,325,5,10.6,1655,Changeover
+382,1/22/2026,M02,Sewing Machine,Line A,Morning,480,423,57,514,390,5,11.43,1571,Electrical Fault
+383,1/22/2026,M02,Sewing Machine,Line A,Evening,480,434,46,474,371,4,11.77,1599,Electrical Fault
+384,1/22/2026,M02,Sewing Machine,Line A,Night,480,410,70,467,294,6,10.55,1551,Material Shortage
+385,1/22/2026,M03,Molding Machine,Line B,Morning,480,345,135,354,206,5,18.37,1174,Mechanical Failure
+386,1/22/2026,M03,Molding Machine,Line B,Evening,480,480,0,354,330,6,23.62,1194,None
+387,1/22/2026,M03,Molding Machine,Line B,Night,480,376,104,322,204,6,19.03,1063,Mechanical Failure
+388,1/22/2026,M04,Molding Machine,Line B,Morning,480,475,5,340,307,7,22.54,1200,None
+389,1/22/2026,M04,Molding Machine,Line B,Evening,480,440,40,324,259,5,22.07,1107,Quality Check
+390,1/22/2026,M04,Molding Machine,Line B,Night,480,455,25,308,240,4,21.37,1075,Material Shortage
+391,1/22/2026,M05,Conveyor,Line C,Morning,480,473,7,632,612,6,7.74,895,None
+392,1/22/2026,M05,Conveyor,Line C,Evening,480,440,40,612,529,5,7.13,888,Planned Maintenance
+393,1/22/2026,M05,Conveyor,Line C,Night,480,423,57,548,376,8,6.81,771,Mechanical Failure
+394,1/22/2026,M06,Assembly Machine,Line C,Morning,480,469,11,426,372,6,17.16,1493,None
+395,1/22/2026,M06,Assembly Machine,Line C,Evening,480,472,8,420,359,6,16.17,1396,None
+396,1/22/2026,M06,Assembly Machine,Line C,Night,480,476,4,394,314,6,17.42,1300,None
+397,1/23/2026,M01,Sewing Machine,Line A,Morning,480,468,12,534,487,6,12.4,1772,None
+398,1/23/2026,M01,Sewing Machine,Line A,Evening,480,411,69,500,340,4,11.23,1706,Material Shortage
+399,1/23/2026,M01,Sewing Machine,Line A,Night,480,389,91,468,273,5,11.27,1502,Electrical Fault
+400,1/23/2026,M02,Sewing Machine,Line A,Morning,480,418,62,512,372,6,10.91,1600,Electrical Fault
+401,1/23/2026,M02,Sewing Machine,Line A,Evening,480,434,46,474,386,5,11.85,1559,Electrical Fault
+402,1/23/2026,M02,Sewing Machine,Line A,Night,480,429,51,445,296,6,11.83,1396,Mechanical Failure
+403,1/23/2026,M03,Molding Machine,Line B,Morning,480,449,31,368,287,6,23.9,1231,Material Shortage
+404,1/23/2026,M03,Molding Machine,Line B,Evening,480,431,49,344,261,5,21.49,1195,Planned Maintenance
+405,1/23/2026,M03,Molding Machine,Line B,Night,480,448,32,336,253,5,21.54,1163,Changeover
+406,1/23/2026,M04,Molding Machine,Line B,Morning,480,469,11,330,312,6,21.11,1138,None
+407,1/23/2026,M04,Molding Machine,Line B,Evening,480,470,10,322,286,7,23.68,1158,None
+408,1/23/2026,M04,Molding Machine,Line B,Night,480,373,107,304,185,4,18.66,991,Electrical Fault
+409,1/23/2026,M05,Conveyor,Line C,Morning,480,451,29,607,557,4,7.4,877,Planned Maintenance
+410,1/23/2026,M05,Conveyor,Line C,Evening,480,417,63,584,449,3,6.84,849,Planned Maintenance
+411,1/23/2026,M05,Conveyor,Line C,Night,480,479,1,571,498,7,8.51,818,None
+412,1/23/2026,M06,Assembly Machine,Line C,Morning,480,471,9,438,373,5,15.74,1428,None
+413,1/23/2026,M06,Assembly Machine,Line C,Evening,480,403,77,408,272,6,16.16,1351,Mechanical Failure
+414,1/23/2026,M06,Assembly Machine,Line C,Night,480,438,42,402,322,7,15.59,1346,Planned Maintenance
+415,1/24/2026,M01,Sewing Machine,Line A,Morning,480,463,17,494,427,8,13.46,1829,Quality Check
+416,1/24/2026,M01,Sewing Machine,Line A,Evening,480,472,8,470,407,5,12.52,1682,None
+417,1/24/2026,M01,Sewing Machine,Line A,Night,480,439,41,447,297,5,11.31,1519,Electrical Fault
+418,1/24/2026,M02,Sewing Machine,Line A,Morning,480,437,43,476,391,4,12.14,1782,Changeover
+419,1/24/2026,M02,Sewing Machine,Line A,Evening,480,452,28,478,383,6,12.29,1691,Material Shortage
+420,1/24/2026,M02,Sewing Machine,Line A,Night,480,382,98,435,258,4,9.52,1447,Electrical Fault
+421,1/24/2026,M03,Molding Machine,Line B,Morning,480,432,48,343,265,6,22.49,1283,Planned Maintenance
+422,1/24/2026,M03,Molding Machine,Line B,Evening,480,447,33,329,276,4,21.16,1204,Operator Delay
+423,1/24/2026,M03,Molding Machine,Line B,Night,480,472,8,322,270,7,23.65,1127,None
+424,1/24/2026,M04,Molding Machine,Line B,Morning,480,440,40,326,276,6,19.95,1125,Electrical Fault
+425,1/24/2026,M04,Molding Machine,Line B,Evening,480,460,20,321,283,5,21.78,1099,Material Shortage
+426,1/24/2026,M04,Molding Machine,Line B,Night,480,384,96,308,175,5,18.01,983,Mechanical Failure
+427,1/24/2026,M05,Conveyor,Line C,Morning,480,458,22,587,462,5,8.1,923,Material Shortage
+428,1/24/2026,M05,Conveyor,Line C,Evening,480,426,54,584,467,3,6.87,876,Material Shortage
+429,1/24/2026,M05,Conveyor,Line C,Night,480,435,45,539,394,5,7.77,826,Material Shortage
+430,1/24/2026,M06,Assembly Machine,Line C,Morning,480,480,0,413,364,5,16.61,1396,None
+431,1/24/2026,M06,Assembly Machine,Line C,Evening,480,358,122,396,269,7,14.19,1291,Mechanical Failure
+432,1/24/2026,M06,Assembly Machine,Line C,Night,480,428,52,378,269,5,16.28,1292,Material Shortage
+433,1/25/2026,M01,Sewing Machine,Line A,Morning,480,468,12,500,435,6,11.95,1836,None
+434,1/25/2026,M01,Sewing Machine,Line A,Evening,480,478,2,479,413,5,12.58,1727,None
+435,1/25/2026,M01,Sewing Machine,Line A,Night,480,469,11,459,387,5,13.47,1577,None
+436,1/25/2026,M02,Sewing Machine,Line A,Morning,480,456,24,498,374,6,12.45,1597,Electrical Fault
+437,1/25/2026,M02,Sewing Machine,Line A,Evening,480,433,47,473,402,7,11.36,1719,Planned Maintenance
+438,1/25/2026,M02,Sewing Machine,Line A,Night,480,381,99,429,254,5,9.51,1468,Mechanical Failure
+439,1/25/2026,M03,Molding Machine,Line B,Morning,480,367,113,353,253,7,18.91,1180,Mechanical Failure
+440,1/25/2026,M03,Molding Machine,Line B,Evening,480,469,11,342,300,5,24.02,1175,None
+441,1/25/2026,M03,Molding Machine,Line B,Night,480,405,75,327,229,4,19.96,1059,Electrical Fault
+442,1/25/2026,M04,Molding Machine,Line B,Morning,480,478,2,338,297,6,23.2,1148,None
+443,1/25/2026,M04,Molding Machine,Line B,Evening,480,468,12,318,279,5,23.18,1153,Operator Delay
+444,1/25/2026,M04,Molding Machine,Line B,Night,480,471,9,309,260,7,23.47,1104,None
+445,1/25/2026,M05,Conveyor,Line C,Morning,480,433,47,592,462,4,7.79,889,Changeover
+446,1/25/2026,M05,Conveyor,Line C,Evening,480,476,4,575,478,3,7.76,874,None
+447,1/25/2026,M05,Conveyor,Line C,Night,480,437,43,533,403,4,7.21,809,Operator Delay
+448,1/25/2026,M06,Assembly Machine,Line C,Morning,480,386,94,416,291,4,13.39,1321,Electrical Fault
+449,1/25/2026,M06,Assembly Machine,Line C,Evening,480,450,30,391,312,5,15.91,1337,Changeover
+450,1/25/2026,M06,Assembly Machine,Line C,Night,480,480,0,373,330,6,17.98,1348,None
+451,1/26/2026,M01,Sewing Machine,Line A,Morning,480,414,66,532,390,5,11.31,1726,Electrical Fault
+452,1/26/2026,M01,Sewing Machine,Line A,Evening,480,429,51,512,368,5,11.31,1610,Electrical Fault
+453,1/26/2026,M01,Sewing Machine,Line A,Night,480,434,46,475,347,5,11.48,1670,Operator Delay
+454,1/26/2026,M02,Sewing Machine,Line A,Morning,480,424,56,504,429,7,11.91,1702,Planned Maintenance
+455,1/26/2026,M02,Sewing Machine,Line A,Evening,480,452,28,468,360,5,12.71,1654,Material Shortage
+456,1/26/2026,M02,Sewing Machine,Line A,Night,480,478,2,446,355,7,12.82,1542,None
+457,1/26/2026,M03,Molding Machine,Line B,Morning,480,478,2,364,350,5,25.57,1245,None
+458,1/26/2026,M03,Molding Machine,Line B,Evening,480,480,0,350,306,7,24.91,1200,None
+459,1/26/2026,M03,Molding Machine,Line B,Night,480,341,139,319,186,5,18.17,1070,Mechanical Failure
+460,1/26/2026,M04,Molding Machine,Line B,Morning,480,443,37,337,306,5,20.89,1137,Operator Delay
+461,1/26/2026,M04,Molding Machine,Line B,Evening,480,475,5,332,274,6,22.06,1151,None
+462,1/26/2026,M04,Molding Machine,Line B,Night,480,469,11,314,243,6,23.02,1065,None
+463,1/26/2026,M05,Conveyor,Line C,Morning,480,473,7,603,519,4,7.49,882,None
+464,1/26/2026,M05,Conveyor,Line C,Evening,480,475,5,597,533,4,8.49,836,None
+465,1/26/2026,M05,Conveyor,Line C,Night,480,470,10,569,489,7,7.76,813,None
+466,1/26/2026,M06,Assembly Machine,Line C,Morning,480,442,38,426,367,8,15.82,1493,Quality Check
+467,1/26/2026,M06,Assembly Machine,Line C,Evening,480,472,8,407,355,7,17.61,1402,None
+468,1/26/2026,M06,Assembly Machine,Line C,Night,480,410,70,391,261,5,13.9,1348,Material Shortage
+469,1/27/2026,M01,Sewing Machine,Line A,Morning,480,416,64,531,405,6,11.6,1676,Mechanical Failure
+470,1/27/2026,M01,Sewing Machine,Line A,Evening,480,447,33,485,406,4,11.4,1726,Operator Delay
+471,1/27/2026,M01,Sewing Machine,Line A,Night,480,436,44,472,383,7,11.83,1687,Quality Check
+472,1/27/2026,M02,Sewing Machine,Line A,Morning,480,478,2,507,488,5,12.08,1789,None
+473,1/27/2026,M02,Sewing Machine,Line A,Evening,480,450,30,487,378,4,11.26,1673,Operator Delay
+474,1/27/2026,M02,Sewing Machine,Line A,Night,480,473,7,455,379,5,13,1614,None
+475,1/27/2026,M03,Molding Machine,Line B,Morning,480,404,76,351,256,4,21.13,1182,Electrical Fault
+476,1/27/2026,M03,Molding Machine,Line B,Evening,480,414,66,341,280,5,21.62,1190,Planned Maintenance
+477,1/27/2026,M03,Molding Machine,Line B,Night,480,334,146,326,178,5,16.17,1075,Mechanical Failure
+478,1/27/2026,M04,Molding Machine,Line B,Morning,480,474,6,337,293,5,22.52,1207,None
+479,1/27/2026,M04,Molding Machine,Line B,Evening,480,477,3,336,287,5,22.37,1140,None
+480,1/27/2026,M04,Molding Machine,Line B,Night,480,468,12,318,277,6,20.8,1103,None
+481,1/27/2026,M05,Conveyor,Line C,Morning,480,478,2,625,598,5,8.3,918,None
+482,1/27/2026,M05,Conveyor,Line C,Evening,480,468,12,597,514,4,7.86,868,None
+483,1/27/2026,M05,Conveyor,Line C,Night,480,395,85,571,356,7,7.09,768,Mechanical Failure
+484,1/27/2026,M06,Assembly Machine,Line C,Morning,480,474,6,430,372,5,16.25,1435,None
+485,1/27/2026,M06,Assembly Machine,Line C,Evening,480,434,46,412,282,4,15.59,1303,Electrical Fault
+486,1/27/2026,M06,Assembly Machine,Line C,Night,480,479,1,399,312,5,17.89,1280,None
+487,1/28/2026,M01,Sewing Machine,Line A,Morning,480,442,38,512,444,4,12.15,1756,Planned Maintenance
+488,1/28/2026,M01,Sewing Machine,Line A,Evening,480,448,32,508,401,4,12.93,1710,Operator Delay
+489,1/28/2026,M01,Sewing Machine,Line A,Night,480,479,1,487,417,6,13.53,1630,None
+490,1/28/2026,M02,Sewing Machine,Line A,Morning,480,474,6,506,489,8,12.86,1693,None
+491,1/28/2026,M02,Sewing Machine,Line A,Evening,480,479,1,470,397,6,12.59,1682,None
+492,1/28/2026,M02,Sewing Machine,Line A,Night,480,459,21,445,337,5,12.46,1468,Electrical Fault
+493,1/28/2026,M03,Molding Machine,Line B,Morning,480,474,6,359,313,5,24.67,1242,None
+494,1/28/2026,M03,Molding Machine,Line B,Evening,480,431,49,352,249,3,21.32,1226,Material Shortage
+495,1/28/2026,M03,Molding Machine,Line B,Night,480,387,93,320,214,7,19.51,1064,Mechanical Failure
+496,1/28/2026,M04,Molding Machine,Line B,Morning,480,404,76,347,244,5,19.31,1101,Mechanical Failure
+497,1/28/2026,M04,Molding Machine,Line B,Evening,480,475,5,335,309,5,23.49,1157,None
+498,1/28/2026,M04,Molding Machine,Line B,Night,480,477,3,312,251,5,22.66,1047,None
+499,1/28/2026,M05,Conveyor,Line C,Morning,480,474,6,606,561,4,8.49,894,None
+500,1/28/2026,M05,Conveyor,Line C,Evening,480,471,9,596,484,5,7.75,882,None
+501,1/28/2026,M05,Conveyor,Line C,Night,480,445,35,580,445,4,7.71,821,Operator Delay
+502,1/28/2026,M06,Assembly Machine,Line C,Morning,480,477,3,443,392,7,17.21,1485,None
+503,1/28/2026,M06,Assembly Machine,Line C,Evening,480,440,40,416,361,6,16.2,1396,Changeover
+504,1/28/2026,M06,Assembly Machine,Line C,Night,480,461,19,401,332,7,16.09,1319,Operator Delay
+505,1/29/2026,M01,Sewing Machine,Line A,Morning,480,461,19,521,451,7,11.81,1728,Operator Delay
+506,1/29/2026,M01,Sewing Machine,Line A,Evening,480,470,10,512,473,6,12.45,1693,None
+507,1/29/2026,M01,Sewing Machine,Line A,Night,480,409,71,475,313,4,11.09,1565,Electrical Fault
+508,1/29/2026,M02,Sewing Machine,Line A,Morning,480,410,70,502,377,4,10.06,1711,Planned Maintenance
+509,1/29/2026,M02,Sewing Machine,Line A,Evening,480,473,7,486,448,5,12.14,1725,None
+510,1/29/2026,M02,Sewing Machine,Line A,Night,480,428,52,460,345,5,10.56,1536,Planned Maintenance
+511,1/29/2026,M03,Molding Machine,Line B,Morning,480,477,3,358,352,8,23.78,1223,None
+512,1/29/2026,M03,Molding Machine,Line B,Evening,480,432,48,353,292,5,20.44,1196,Changeover
+513,1/29/2026,M03,Molding Machine,Line B,Night,480,480,0,329,281,6,23.92,1109,None
+514,1/29/2026,M04,Molding Machine,Line B,Morning,480,474,6,331,296,5,23.76,1203,None
+515,1/29/2026,M04,Molding Machine,Line B,Evening,480,469,11,334,297,5,22.85,1117,Operator Delay
+516,1/29/2026,M04,Molding Machine,Line B,Night,480,392,88,313,206,4,19.76,1038,Material Shortage
+517,1/29/2026,M05,Conveyor,Line C,Morning,480,473,7,615,570,5,8.45,866,None
+518,1/29/2026,M05,Conveyor,Line C,Evening,480,451,29,603,463,4,7.41,800,Electrical Fault
+519,1/29/2026,M05,Conveyor,Line C,Night,480,470,10,579,466,7,8.25,843,None
+520,1/29/2026,M06,Assembly Machine,Line C,Morning,480,450,30,440,368,4,16.43,1468,Operator Delay
+521,1/29/2026,M06,Assembly Machine,Line C,Evening,480,469,11,420,383,5,16.68,1431,None
+522,1/29/2026,M06,Assembly Machine,Line C,Night,480,424,56,387,279,6,14.12,1330,Changeover
+523,1/30/2026,M01,Sewing Machine,Line A,Morning,480,470,10,529,457,6,13.16,1837,None
+524,1/30/2026,M01,Sewing Machine,Line A,Evening,480,479,1,498,469,6,12.84,1670,None
+525,1/30/2026,M01,Sewing Machine,Line A,Night,480,468,12,462,375,6,12.12,1594,None
+526,1/30/2026,M02,Sewing Machine,Line A,Morning,480,474,6,493,434,7,13.05,1768,None
+527,1/30/2026,M02,Sewing Machine,Line A,Evening,480,418,62,483,390,7,10.5,1613,Planned Maintenance
+528,1/30/2026,M02,Sewing Machine,Line A,Night,480,470,10,454,353,5,12.73,1577,None
+529,1/30/2026,M03,Molding Machine,Line B,Morning,480,478,2,367,323,5,25.78,1271,None
+530,1/30/2026,M03,Molding Machine,Line B,Evening,480,471,9,342,288,6,24.34,1168,None
+531,1/30/2026,M03,Molding Machine,Line B,Night,480,396,84,319,199,4,19.14,1025,Electrical Fault
+532,1/30/2026,M04,Molding Machine,Line B,Morning,480,449,31,349,288,5,22.6,1195,Planned Maintenance
+533,1/30/2026,M04,Molding Machine,Line B,Evening,480,449,31,321,275,6,20.29,1096,Operator Delay
+534,1/30/2026,M04,Molding Machine,Line B,Night,480,407,73,312,217,5,18.57,1103,Material Shortage
+535,1/30/2026,M05,Conveyor,Line C,Morning,480,476,4,607,555,4,8.57,916,None
+536,1/30/2026,M05,Conveyor,Line C,Evening,480,472,8,610,545,5,7.53,837,None
+537,1/30/2026,M05,Conveyor,Line C,Night,480,476,4,571,483,4,7.59,800,None
+538,1/30/2026,M06,Assembly Machine,Line C,Morning,480,424,56,438,353,6,14.15,1441,Planned Maintenance
+539,1/30/2026,M06,Assembly Machine,Line C,Evening,480,478,2,418,352,5,16.51,1383,None
+540,1/30/2026,M06,Assembly Machine,Line C,Night,480,432,48,389,290,7,15.57,1280,Quality Check
+541,1/31/2026,M01,Sewing Machine,Line A,Morning,480,459,21,506,431,5,11.91,1833,Material Shortage
+542,1/31/2026,M01,Sewing Machine,Line A,Evening,480,442,38,471,379,5,12.34,1674,Changeover
+543,1/31/2026,M01,Sewing Machine,Line A,Night,480,392,88,467,313,8,11.07,1458,Mechanical Failure
+544,1/31/2026,M02,Sewing Machine,Line A,Morning,480,443,37,493,400,7,12.15,1694,Operator Delay
+545,1/31/2026,M02,Sewing Machine,Line A,Evening,480,457,23,476,397,7,11.88,1704,Quality Check
+546,1/31/2026,M02,Sewing Machine,Line A,Night,480,475,5,452,379,6,11.75,1542,None
+547,1/31/2026,M03,Molding Machine,Line B,Morning,480,473,7,341,322,6,25.05,1253,None
+548,1/31/2026,M03,Molding Machine,Line B,Evening,480,352,128,333,207,5,20.02,1090,Mechanical Failure
+549,1/31/2026,M03,Molding Machine,Line B,Night,480,455,25,316,269,7,23.33,1113,Quality Check
+550,1/31/2026,M04,Molding Machine,Line B,Morning,480,465,15,336,270,7,20.94,1138,Material Shortage
+551,1/31/2026,M04,Molding Machine,Line B,Evening,480,407,73,313,229,6,20.38,1065,Mechanical Failure
+552,1/31/2026,M04,Molding Machine,Line B,Night,480,429,51,299,233,5,19.9,1072,Operator Delay
+553,1/31/2026,M05,Conveyor,Line C,Morning,480,461,19,592,547,7,7.32,907,Quality Check
+554,1/31/2026,M05,Conveyor,Line C,Evening,480,450,30,587,493,5,7.24,835,Planned Maintenance
+555,1/31/2026,M05,Conveyor,Line C,Night,480,413,67,556,365,4,6.99,745,Electrical Fault
+556,1/31/2026,M06,Assembly Machine,Line C,Morning,480,432,48,426,352,7,16.4,1457,Changeover
+557,1/31/2026,M06,Assembly Machine,Line C,Evening,480,440,40,406,308,5,16.03,1339,Material Shortage
+558,1/31/2026,M06,Assembly Machine,Line C,Night,480,439,41,385,279,5,16.1,1283,Planned Maintenance
+559,2/1/2026,M01,Sewing Machine,Line A,Morning,480,480,0,503,494,6,14.01,1835,None
+560,2/1/2026,M01,Sewing Machine,Line A,Evening,480,415,65,498,362,5,10.92,1735,Planned Maintenance
+561,2/1/2026,M01,Sewing Machine,Line A,Night,480,478,2,457,393,5,12.47,1671,None
+562,2/1/2026,M02,Sewing Machine,Line A,Morning,480,362,118,482,331,8,9.95,1585,Mechanical Failure
+563,2/1/2026,M02,Sewing Machine,Line A,Evening,480,476,4,466,394,7,12.05,1702,None
+564,2/1/2026,M02,Sewing Machine,Line A,Night,480,411,69,442,303,6,11.14,1588,Planned Maintenance
+565,2/1/2026,M03,Molding Machine,Line B,Morning,480,436,44,357,297,6,24.39,1130,Mechanical Failure
+566,2/1/2026,M03,Molding Machine,Line B,Evening,480,476,4,336,311,5,23.99,1232,None
+567,2/1/2026,M03,Molding Machine,Line B,Night,480,455,25,313,242,5,22.07,1126,Quality Check
+568,2/1/2026,M04,Molding Machine,Line B,Morning,480,471,9,338,289,6,23.61,1208,None
+569,2/1/2026,M04,Molding Machine,Line B,Evening,480,473,7,321,284,6,23.81,1161,None
+570,2/1/2026,M04,Molding Machine,Line B,Night,480,433,47,295,211,6,19.42,1048,Operator Delay
+571,2/1/2026,M05,Conveyor,Line C,Morning,480,479,1,611,527,4,8.4,865,None
+572,2/1/2026,M05,Conveyor,Line C,Evening,480,394,86,574,375,6,6.65,792,Mechanical Failure
+573,2/1/2026,M05,Conveyor,Line C,Night,480,474,6,531,443,4,7.8,796,None
+574,2/1/2026,M06,Assembly Machine,Line C,Morning,480,473,7,413,367,5,17.7,1418,None
+575,2/1/2026,M06,Assembly Machine,Line C,Evening,480,424,56,411,306,5,15.09,1286,Mechanical Failure
+576,2/1/2026,M06,Assembly Machine,Line C,Night,480,377,103,374,235,5,13.59,1215,Mechanical Failure
+577,2/2/2026,M01,Sewing Machine,Line A,Morning,480,353,127,534,331,7,9.85,1656,Mechanical Failure
+578,2/2/2026,M01,Sewing Machine,Line A,Evening,480,426,54,486,349,4,11.85,1714,Material Shortage
+579,2/2/2026,M01,Sewing Machine,Line A,Night,480,407,73,467,343,6,10.81,1518,Electrical Fault
+580,2/2/2026,M02,Sewing Machine,Line A,Morning,480,428,52,515,402,5,11.98,1785,Changeover
+581,2/2/2026,M02,Sewing Machine,Line A,Evening,480,467,13,474,391,6,12.93,1675,Operator Delay
+582,2/2/2026,M02,Sewing Machine,Line A,Night,480,474,6,467,380,6,11.88,1551,None
+583,2/2/2026,M03,Molding Machine,Line B,Morning,480,468,12,365,343,10,23.38,1205,Quality Check
+584,2/2/2026,M03,Molding Machine,Line B,Evening,480,462,18,353,307,5,21.85,1233,Changeover
+585,2/2/2026,M03,Molding Machine,Line B,Night,480,389,91,334,214,7,21.88,1052,Mechanical Failure
+586,2/2/2026,M04,Molding Machine,Line B,Morning,480,345,135,336,223,5,17.24,1098,Mechanical Failure
+587,2/2/2026,M04,Molding Machine,Line B,Evening,480,401,79,317,245,4,17.72,1165,Planned Maintenance
+588,2/2/2026,M04,Molding Machine,Line B,Night,480,435,45,312,206,5,21.68,987,Electrical Fault
+589,2/2/2026,M05,Conveyor,Line C,Morning,480,445,35,629,574,4,7.42,920,Planned Maintenance
+590,2/2/2026,M05,Conveyor,Line C,Evening,480,477,3,605,546,5,8.16,879,None
+591,2/2/2026,M05,Conveyor,Line C,Night,480,475,5,554,466,5,7.8,804,None
+592,2/2/2026,M06,Assembly Machine,Line C,Morning,480,443,37,430,379,6,16.61,1452,Changeover
+593,2/2/2026,M06,Assembly Machine,Line C,Evening,480,422,58,407,293,6,16.52,1293,Mechanical Failure
+594,2/2/2026,M06,Assembly Machine,Line C,Night,480,476,4,395,351,8,16.16,1319,None
+595,2/3/2026,M01,Sewing Machine,Line A,Morning,480,423,57,517,420,4,11.93,1827,Material Shortage
+596,2/3/2026,M01,Sewing Machine,Line A,Evening,480,480,0,514,481,6,13.14,1691,None
+597,2/3/2026,M01,Sewing Machine,Line A,Night,480,469,11,467,372,5,12.15,1598,None
+598,2/3/2026,M02,Sewing Machine,Line A,Morning,480,447,33,510,409,4,11.78,1737,Material Shortage
+599,2/3/2026,M02,Sewing Machine,Line A,Evening,480,431,49,481,355,6,11.84,1633,Material Shortage
+600,2/3/2026,M02,Sewing Machine,Line A,Night,480,473,7,444,360,8,13.23,1529,None
+601,2/3/2026,M03,Molding Machine,Line B,Morning,480,406,74,367,289,6,20.92,1265,Planned Maintenance
+602,2/3/2026,M03,Molding Machine,Line B,Evening,480,476,4,346,288,5,23.65,1170,None
+603,2/3/2026,M03,Molding Machine,Line B,Night,480,447,33,337,277,5,23.1,1128,Changeover
+604,2/3/2026,M04,Molding Machine,Line B,Morning,480,478,2,342,313,5,22.77,1194,None
+605,2/3/2026,M04,Molding Machine,Line B,Evening,480,460,20,322,276,5,20.61,1126,Material Shortage
+606,2/3/2026,M04,Molding Machine,Line B,Night,480,405,75,314,219,6,19.05,1094,Planned Maintenance
+607,2/3/2026,M05,Conveyor,Line C,Morning,480,477,3,611,539,4,8.55,873,None
+608,2/3/2026,M05,Conveyor,Line C,Evening,480,477,3,581,482,4,8.35,850,None
+609,2/3/2026,M05,Conveyor,Line C,Night,480,420,60,565,428,5,7.44,793,Changeover
+610,2/3/2026,M06,Assembly Machine,Line C,Morning,480,352,128,438,285,6,14.48,1354,Mechanical Failure
+611,2/3/2026,M06,Assembly Machine,Line C,Evening,480,476,4,405,342,6,16.17,1407,None
+612,2/3/2026,M06,Assembly Machine,Line C,Night,480,479,1,399,327,6,16.99,1351,None
+613,2/4/2026,M01,Sewing Machine,Line A,Morning,480,468,12,505,476,5,13.13,1850,None
+614,2/4/2026,M01,Sewing Machine,Line A,Evening,480,443,37,495,395,7,11.91,1723,Quality Check
+615,2/4/2026,M01,Sewing Machine,Line A,Night,480,468,12,480,391,6,13.47,1666,None
+616,2/4/2026,M02,Sewing Machine,Line A,Morning,480,469,11,505,429,5,11.63,1685,None
+617,2/4/2026,M02,Sewing Machine,Line A,Evening,480,402,78,473,319,4,11.04,1574,Electrical Fault
+618,2/4/2026,M02,Sewing Machine,Line A,Night,480,411,69,458,315,6,10.96,1555,Planned Maintenance
+619,2/4/2026,M03,Molding Machine,Line B,Morning,480,410,70,363,291,4,20.98,1266,Planned Maintenance
+620,2/4/2026,M03,Molding Machine,Line B,Evening,480,471,9,336,308,7,24.09,1162,None
+621,2/4/2026,M03,Molding Machine,Line B,Night,480,472,8,321,269,7,22.96,1147,None
+622,2/4/2026,M04,Molding Machine,Line B,Morning,480,471,9,350,319,5,21.19,1183,None
+623,2/4/2026,M04,Molding Machine,Line B,Evening,480,468,12,322,277,4,23.08,1142,None
+624,2/4/2026,M04,Molding Machine,Line B,Night,480,448,32,307,248,7,22.02,1043,Quality Check
+625,2/4/2026,M05,Conveyor,Line C,Morning,480,448,32,634,519,5,7.9,893,Material Shortage
+626,2/4/2026,M05,Conveyor,Line C,Evening,480,473,7,605,525,4,8.1,847,None
+627,2/4/2026,M05,Conveyor,Line C,Night,480,437,43,580,474,7,7.71,819,Operator Delay
+628,2/4/2026,M06,Assembly Machine,Line C,Morning,480,472,8,429,375,4,17.57,1472,None
+629,2/4/2026,M06,Assembly Machine,Line C,Evening,480,451,29,416,320,6,16.84,1385,Material Shortage
+630,2/4/2026,M06,Assembly Machine,Line C,Night,480,435,45,395,299,4,15.04,1282,Planned Maintenance
+631,2/5/2026,M01,Sewing Machine,Line A,Morning,480,476,4,507,445,6,13.47,1812,None
+632,2/5/2026,M01,Sewing Machine,Line A,Evening,480,416,64,488,399,5,12.15,1661,Planned Maintenance
+633,2/5/2026,M01,Sewing Machine,Line A,Night,480,470,10,472,380,6,13.46,1656,None
+634,2/5/2026,M02,Sewing Machine,Line A,Morning,480,469,11,513,488,6,12.67,1682,None
+635,2/5/2026,M02,Sewing Machine,Line A,Evening,480,478,2,475,432,7,13.17,1622,None
+636,2/5/2026,M02,Sewing Machine,Line A,Night,480,435,45,467,334,6,11.96,1589,Planned Maintenance
+637,2/5/2026,M03,Molding Machine,Line B,Morning,480,476,4,362,310,6,25.14,1287,None
+638,2/5/2026,M03,Molding Machine,Line B,Evening,480,439,41,353,305,4,22.95,1201,Operator Delay
+639,2/5/2026,M03,Molding Machine,Line B,Night,480,406,74,337,234,8,20.59,1061,Mechanical Failure
+640,2/5/2026,M04,Molding Machine,Line B,Morning,480,448,32,340,278,8,21.21,1157,Quality Check
+641,2/5/2026,M04,Molding Machine,Line B,Evening,480,455,25,336,301,10,22.82,1165,Quality Check
+642,2/5/2026,M04,Molding Machine,Line B,Night,480,406,74,318,233,5,18.71,1090,Planned Maintenance
+643,2/5/2026,M05,Conveyor,Line C,Morning,480,476,4,636,601,4,7.89,893,None
+644,2/5/2026,M05,Conveyor,Line C,Evening,480,422,58,601,436,7,7.15,813,Mechanical Failure
+645,2/5/2026,M05,Conveyor,Line C,Night,480,423,57,567,443,5,7.14,820,Operator Delay
+646,2/5/2026,M06,Assembly Machine,Line C,Morning,480,453,27,430,375,6,17.08,1456,Material Shortage
+647,2/5/2026,M06,Assembly Machine,Line C,Evening,480,423,57,415,317,4,15.31,1281,Electrical Fault
+648,2/5/2026,M06,Assembly Machine,Line C,Night,480,470,10,383,327,5,15.71,1300,None
+649,2/6/2026,M01,Sewing Machine,Line A,Morning,480,469,11,513,437,5,12.89,1759,None
+650,2/6/2026,M01,Sewing Machine,Line A,Evening,480,478,2,504,436,6,12.8,1687,None
+651,2/6/2026,M01,Sewing Machine,Line A,Night,480,443,37,465,348,5,11.6,1640,Operator Delay
+652,2/6/2026,M02,Sewing Machine,Line A,Morning,480,479,1,502,480,5,11.96,1705,None
+653,2/6/2026,M02,Sewing Machine,Line A,Evening,480,472,8,472,412,7,12.15,1635,None
+654,2/6/2026,M02,Sewing Machine,Line A,Night,480,443,37,458,318,5,10.91,1485,Electrical Fault
+655,2/6/2026,M03,Molding Machine,Line B,Morning,480,473,7,356,307,6,25.18,1208,None
+656,2/6/2026,M03,Molding Machine,Line B,Evening,480,458,22,354,268,6,24.64,1090,Electrical Fault
+657,2/6/2026,M03,Molding Machine,Line B,Night,480,400,80,335,226,6,21.82,1030,Mechanical Failure
+658,2/6/2026,M04,Molding Machine,Line B,Morning,480,480,0,333,322,6,24.28,1182,None
+659,2/6/2026,M04,Molding Machine,Line B,Evening,480,437,43,320,252,5,21.26,1124,Operator Delay
+660,2/6/2026,M04,Molding Machine,Line B,Night,480,477,3,317,273,8,22.44,1034,None
+661,2/6/2026,M05,Conveyor,Line C,Morning,480,422,58,624,443,8,7.49,828,Mechanical Failure
+662,2/6/2026,M05,Conveyor,Line C,Evening,480,441,39,597,480,5,7.78,819,Electrical Fault
+663,2/6/2026,M05,Conveyor,Line C,Night,480,471,9,559,455,5,7.49,838,None
+664,2/6/2026,M06,Assembly Machine,Line C,Morning,480,479,1,423,383,6,17.92,1392,None
+665,2/6/2026,M06,Assembly Machine,Line C,Evening,480,476,4,404,344,4,16.2,1337,None
+666,2/6/2026,M06,Assembly Machine,Line C,Night,480,442,38,382,297,8,16.1,1323,Quality Check
+667,2/7/2026,M01,Sewing Machine,Line A,Morning,480,458,22,493,454,8,11.76,1799,Quality Check
+668,2/7/2026,M01,Sewing Machine,Line A,Evening,480,447,33,488,382,4,12.31,1686,Material Shortage
+669,2/7/2026,M01,Sewing Machine,Line A,Night,480,454,26,457,369,6,11.62,1601,Material Shortage
+670,2/7/2026,M02,Sewing Machine,Line A,Morning,480,473,7,479,422,6,11.67,1682,None
+671,2/7/2026,M02,Sewing Machine,Line A,Evening,480,439,41,454,341,6,11.01,1649,Electrical Fault
+672,2/7/2026,M02,Sewing Machine,Line A,Night,480,391,89,450,290,8,10.35,1480,Mechanical Failure
+673,2/7/2026,M03,Molding Machine,Line B,Morning,480,471,9,358,338,5,25.32,1253,None
+674,2/7/2026,M03,Molding Machine,Line B,Evening,480,444,36,332,270,5,22.88,1164,Changeover
+675,2/7/2026,M03,Molding Machine,Line B,Night,480,385,95,311,187,6,20.57,1047,Mechanical Failure
+676,2/7/2026,M04,Molding Machine,Line B,Morning,480,407,73,330,268,5,18.8,1176,Planned Maintenance
+677,2/7/2026,M04,Molding Machine,Line B,Evening,480,448,32,326,256,8,22.2,1092,Quality Check
+678,2/7/2026,M04,Molding Machine,Line B,Night,480,385,95,303,172,6,19.4,1001,Mechanical Failure
+679,2/7/2026,M05,Conveyor,Line C,Morning,480,426,54,604,448,4,7.6,913,Material Shortage
+680,2/7/2026,M05,Conveyor,Line C,Evening,480,476,4,562,526,5,8.39,884,None
+681,2/7/2026,M05,Conveyor,Line C,Night,480,472,8,540,474,4,8.07,830,None
+682,2/7/2026,M06,Assembly Machine,Line C,Morning,480,413,67,412,290,4,14.15,1438,Material Shortage
+683,2/7/2026,M06,Assembly Machine,Line C,Evening,480,479,1,393,347,6,17.84,1413,None
+684,2/7/2026,M06,Assembly Machine,Line C,Night,480,474,6,378,328,7,16.75,1347,None
+685,2/8/2026,M01,Sewing Machine,Line A,Morning,480,381,99,510,321,7,10.09,1609,Mechanical Failure
+686,2/8/2026,M01,Sewing Machine,Line A,Evening,480,470,10,481,415,6,12.74,1671,None
+687,2/8/2026,M01,Sewing Machine,Line A,Night,480,478,2,468,415,6,12.9,1602,None
+688,2/8/2026,M02,Sewing Machine,Line A,Morning,480,474,6,485,454,7,12.65,1727,None
+689,2/8/2026,M02,Sewing Machine,Line A,Evening,480,474,6,467,402,4,13.14,1679,None
+690,2/8/2026,M02,Sewing Machine,Line A,Night,480,480,0,447,352,8,12.31,1547,None
+691,2/8/2026,M03,Molding Machine,Line B,Morning,480,476,4,345,315,7,25.3,1244,None
+692,2/8/2026,M03,Molding Machine,Line B,Evening,480,475,5,327,290,6,22.57,1194,None
+693,2/8/2026,M03,Molding Machine,Line B,Night,480,475,5,314,264,6,24.71,1151,None
+694,2/8/2026,M04,Molding Machine,Line B,Morning,480,353,127,322,199,4,18.48,1040,Mechanical Failure
+695,2/8/2026,M04,Molding Machine,Line B,Evening,480,392,88,311,222,4,19.38,1104,Electrical Fault
+696,2/8/2026,M04,Molding Machine,Line B,Night,480,441,39,304,246,8,20.35,1081,Quality Check
+697,2/8/2026,M05,Conveyor,Line C,Morning,480,427,53,596,472,4,6.92,900,Planned Maintenance
+698,2/8/2026,M05,Conveyor,Line C,Evening,480,421,59,572,445,3,7.08,812,Electrical Fault
+699,2/8/2026,M05,Conveyor,Line C,Night,480,476,4,561,444,4,7.62,816,None
+700,2/8/2026,M06,Assembly Machine,Line C,Morning,480,445,35,412,345,5,16.77,1403,Planned Maintenance
+701,2/8/2026,M06,Assembly Machine,Line C,Evening,480,477,3,397,347,6,16.67,1358,None
+702,2/8/2026,M06,Assembly Machine,Line C,Night,480,406,74,377,241,4,15.01,1319,Material Shortage
+703,2/9/2026,M01,Sewing Machine,Line A,Morning,480,477,3,513,498,5,13.11,1796,None
+704,2/9/2026,M01,Sewing Machine,Line A,Evening,480,454,26,511,413,4,12.37,1693,Planned Maintenance
+705,2/9/2026,M01,Sewing Machine,Line A,Night,480,432,48,475,375,7,11.46,1667,Operator Delay
+706,2/9/2026,M02,Sewing Machine,Line A,Morning,480,470,10,498,481,8,12.39,1778,None
+707,2/9/2026,M02,Sewing Machine,Line A,Evening,480,443,37,489,349,4,11.78,1595,Electrical Fault
+708,2/9/2026,M02,Sewing Machine,Line A,Night,480,369,111,458,280,7,9.84,1442,Mechanical Failure
+709,2/9/2026,M03,Molding Machine,Line B,Morning,480,473,7,363,351,6,24.59,1235,None
+710,2/9/2026,M03,Molding Machine,Line B,Evening,480,354,126,336,197,5,19.48,1113,Mechanical Failure
+711,2/9/2026,M03,Molding Machine,Line B,Night,480,456,24,336,275,5,23.96,1102,Operator Delay
+712,2/9/2026,M04,Molding Machine,Line B,Morning,480,457,23,342,266,5,21.73,1162,Material Shortage
+713,2/9/2026,M04,Molding Machine,Line B,Evening,480,473,7,326,273,5,22.61,1133,None
+714,2/9/2026,M04,Molding Machine,Line B,Night,480,426,54,300,224,5,21.14,1105,Material Shortage
+715,2/9/2026,M05,Conveyor,Line C,Morning,480,430,50,612,469,3,7.04,914,Material Shortage
+716,2/9/2026,M05,Conveyor,Line C,Evening,480,477,3,583,487,4,8.19,879,None
+717,2/9/2026,M05,Conveyor,Line C,Night,480,430,50,548,426,5,6.95,815,Changeover
+718,2/9/2026,M06,Assembly Machine,Line C,Morning,480,412,68,436,361,5,13.98,1433,Planned Maintenance
+719,2/9/2026,M06,Assembly Machine,Line C,Evening,480,475,5,401,374,5,18.11,1387,None
+720,2/9/2026,M06,Assembly Machine,Line C,Night,480,449,31,394,296,8,15.16,1317,Quality Check
+721,2/10/2026,M01,Sewing Machine,Line A,Morning,480,450,30,521,468,7,12.8,1748,Planned Maintenance
+722,2/10/2026,M01,Sewing Machine,Line A,Evening,480,445,35,505,397,4,13.01,1661,Planned Maintenance
+723,2/10/2026,M01,Sewing Machine,Line A,Night,480,458,22,478,392,7,12.04,1612,Quality Check
+724,2/10/2026,M02,Sewing Machine,Line A,Morning,480,468,12,492,438,6,12.79,1742,None
+725,2/10/2026,M02,Sewing Machine,Line A,Evening,480,428,52,489,389,5,11.33,1693,Changeover
+726,2/10/2026,M02,Sewing Machine,Line A,Night,480,417,63,468,326,5,10.99,1574,Planned Maintenance
+727,2/10/2026,M03,Molding Machine,Line B,Morning,480,448,32,350,306,4,22.6,1212,Changeover
+728,2/10/2026,M03,Molding Machine,Line B,Evening,480,439,41,336,256,5,22.49,1122,Electrical Fault
+729,2/10/2026,M03,Molding Machine,Line B,Night,480,403,77,335,241,7,19.97,1123,Material Shortage
+730,2/10/2026,M04,Molding Machine,Line B,Morning,480,456,24,335,279,6,20.25,1146,Operator Delay
+731,2/10/2026,M04,Molding Machine,Line B,Evening,480,469,11,334,309,6,21.67,1157,None
+732,2/10/2026,M04,Molding Machine,Line B,Night,480,459,21,310,233,7,22.51,1090,Operator Delay
+733,2/10/2026,M05,Conveyor,Line C,Morning,480,412,68,631,504,3,6.8,833,Electrical Fault
+734,2/10/2026,M05,Conveyor,Line C,Evening,480,479,1,586,543,3,7.51,830,None
+735,2/10/2026,M05,Conveyor,Line C,Night,480,471,9,562,495,6,7.98,789,None
+736,2/10/2026,M06,Assembly Machine,Line C,Morning,480,445,35,417,343,8,14.88,1486,Quality Check
+737,2/10/2026,M06,Assembly Machine,Line C,Evening,480,429,51,414,332,8,16.44,1323,Mechanical Failure
+738,2/10/2026,M06,Assembly Machine,Line C,Night,480,479,1,382,321,5,17.82,1358,None
+739,2/11/2026,M01,Sewing Machine,Line A,Morning,480,474,6,517,456,6,13.3,1842,None
+740,2/11/2026,M01,Sewing Machine,Line A,Evening,480,444,36,496,406,4,11.88,1723,Planned Maintenance
+741,2/11/2026,M01,Sewing Machine,Line A,Night,480,471,9,478,393,5,12.56,1579,None
+742,2/11/2026,M02,Sewing Machine,Line A,Morning,480,479,1,488,458,8,11.92,1791,None
+743,2/11/2026,M02,Sewing Machine,Line A,Evening,480,429,51,473,363,5,11.8,1664,Material Shortage
+744,2/11/2026,M02,Sewing Machine,Line A,Night,480,472,8,455,358,7,12.85,1554,None
+745,2/11/2026,M03,Molding Machine,Line B,Morning,480,470,10,362,346,6,23.72,1264,None
+746,2/11/2026,M03,Molding Machine,Line B,Evening,480,480,0,347,322,7,24.82,1184,None
+747,2/11/2026,M03,Molding Machine,Line B,Night,480,409,71,325,218,5,20.21,1044,Mechanical Failure
+748,2/11/2026,M04,Molding Machine,Line B,Morning,480,459,21,333,295,5,22.55,1191,Operator Delay
+749,2/11/2026,M04,Molding Machine,Line B,Evening,480,468,12,322,264,6,23.27,1091,None
+750,2/11/2026,M04,Molding Machine,Line B,Night,480,470,10,314,256,6,21.25,1095,None
+751,2/11/2026,M05,Conveyor,Line C,Morning,480,476,4,602,573,5,8.04,875,None
+752,2/11/2026,M05,Conveyor,Line C,Evening,480,473,7,598,532,4,7.43,860,None
+753,2/11/2026,M05,Conveyor,Line C,Night,480,478,2,580,512,6,8.29,818,None
+754,2/11/2026,M06,Assembly Machine,Line C,Morning,480,397,83,428,292,7,14.13,1349,Mechanical Failure
+755,2/11/2026,M06,Assembly Machine,Line C,Evening,480,433,47,423,325,5,15.56,1338,Electrical Fault
+756,2/11/2026,M06,Assembly Machine,Line C,Night,480,403,77,384,271,5,15.04,1273,Electrical Fault
+757,2/12/2026,M01,Sewing Machine,Line A,Morning,480,435,45,507,416,6,11.73,1837,Operator Delay
+758,2/12/2026,M01,Sewing Machine,Line A,Evening,480,428,52,489,396,4,11.09,1684,Changeover
+759,2/12/2026,M01,Sewing Machine,Line A,Night,480,475,5,469,387,5,13.67,1649,None
+760,2/12/2026,M02,Sewing Machine,Line A,Morning,480,475,5,486,427,6,12.35,1687,None
+761,2/12/2026,M02,Sewing Machine,Line A,Evening,480,480,0,481,437,5,12.64,1652,None
+762,2/12/2026,M02,Sewing Machine,Line A,Night,480,410,70,465,333,5,11.15,1589,Planned Maintenance
+763,2/12/2026,M03,Molding Machine,Line B,Morning,480,419,61,366,298,4,21.05,1222,Planned Maintenance
+764,2/12/2026,M03,Molding Machine,Line B,Evening,480,459,21,342,267,5,23.05,1122,Electrical Fault
+765,2/12/2026,M03,Molding Machine,Line B,Night,480,435,45,335,238,6,20.91,1105,Planned Maintenance
+766,2/12/2026,M04,Molding Machine,Line B,Morning,480,462,18,334,269,5,22.5,1140,Material Shortage
+767,2/12/2026,M04,Molding Machine,Line B,Evening,480,407,73,318,244,4,19.27,1029,Electrical Fault
+768,2/12/2026,M04,Molding Machine,Line B,Night,480,478,2,309,263,6,23.86,1092,None
+769,2/12/2026,M05,Conveyor,Line C,Morning,480,430,50,614,482,4,7.74,880,Planned Maintenance
+770,2/12/2026,M05,Conveyor,Line C,Evening,480,470,10,608,497,4,7.8,841,None
+771,2/12/2026,M05,Conveyor,Line C,Night,480,469,11,580,485,6,8.01,812,None
+772,2/12/2026,M06,Assembly Machine,Line C,Morning,480,473,7,427,371,5,17.85,1396,None
+773,2/12/2026,M06,Assembly Machine,Line C,Evening,480,456,24,407,351,6,17,1338,Operator Delay
+774,2/12/2026,M06,Assembly Machine,Line C,Night,480,479,1,383,305,4,17.68,1277,None
+775,2/13/2026,M01,Sewing Machine,Line A,Morning,480,368,112,510,322,6,10.33,1606,Mechanical Failure
+776,2/13/2026,M01,Sewing Machine,Line A,Evening,480,446,34,485,397,4,12.93,1734,Planned Maintenance
+777,2/13/2026,M01,Sewing Machine,Line A,Night,480,436,44,466,376,7,11.66,1574,Operator Delay
+778,2/13/2026,M02,Sewing Machine,Line A,Morning,480,419,61,501,403,5,11.34,1715,Planned Maintenance
+779,2/13/2026,M02,Sewing Machine,Line A,Evening,480,446,34,478,417,7,11.32,1635,Planned Maintenance
+780,2/13/2026,M02,Sewing Machine,Line A,Night,480,419,61,451,336,5,11.69,1631,Planned Maintenance
+781,2/13/2026,M03,Molding Machine,Line B,Morning,480,438,42,353,315,6,23.35,1277,Operator Delay
+782,2/13/2026,M03,Molding Machine,Line B,Evening,480,446,34,340,241,4,22.18,1103,Electrical Fault
+783,2/13/2026,M03,Molding Machine,Line B,Night,480,422,58,327,244,6,21.76,1135,Planned Maintenance
+784,2/13/2026,M04,Molding Machine,Line B,Morning,480,414,66,348,255,6,21.66,1139,Mechanical Failure
+785,2/13/2026,M04,Molding Machine,Line B,Evening,480,455,25,321,273,4,20.54,1112,Changeover
+786,2/13/2026,M04,Molding Machine,Line B,Night,480,383,97,316,185,5,18.73,1027,Mechanical Failure
+787,2/13/2026,M05,Conveyor,Line C,Morning,480,449,31,626,504,5,8.02,870,Electrical Fault
+788,2/13/2026,M05,Conveyor,Line C,Evening,480,455,25,608,482,5,8.02,860,Changeover
+789,2/13/2026,M05,Conveyor,Line C,Night,480,445,35,566,411,6,7.03,820,Changeover
+790,2/13/2026,M06,Assembly Machine,Line C,Morning,480,472,8,423,376,7,17.98,1459,None
+791,2/13/2026,M06,Assembly Machine,Line C,Evening,480,469,11,417,352,6,15.92,1345,None
+792,2/13/2026,M06,Assembly Machine,Line C,Night,480,470,10,396,343,6,16.81,1329,None
+793,2/14/2026,M01,Sewing Machine,Line A,Morning,480,469,11,510,478,6,13.46,1745,None
+794,2/14/2026,M01,Sewing Machine,Line A,Evening,480,439,41,474,359,6,12.5,1639,Mechanical Failure
+795,2/14/2026,M01,Sewing Machine,Line A,Night,480,456,24,450,346,6,12.65,1599,Operator Delay
+796,2/14/2026,M02,Sewing Machine,Line A,Morning,480,477,3,479,467,7,12.08,1768,None
+797,2/14/2026,M02,Sewing Machine,Line A,Evening,480,475,5,465,431,7,12.19,1621,None
+798,2/14/2026,M02,Sewing Machine,Line A,Night,480,471,9,446,349,7,12.54,1639,None
+799,2/14/2026,M03,Molding Machine,Line B,Morning,480,476,4,354,335,5,23.45,1208,None
+800,2/14/2026,M03,Molding Machine,Line B,Evening,480,467,13,337,287,4,24.14,1202,Operator Delay
+801,2/14/2026,M03,Molding Machine,Line B,Night,480,452,28,312,235,6,21.28,1112,Changeover
+802,2/14/2026,M04,Molding Machine,Line B,Morning,480,439,41,321,258,5,19.95,1165,Material Shortage
+803,2/14/2026,M04,Molding Machine,Line B,Evening,480,438,42,313,227,3,21.55,1166,Material Shortage
+804,2/14/2026,M04,Molding Machine,Line B,Night,480,427,53,293,207,6,19.7,1051,Planned Maintenance
+805,2/14/2026,M05,Conveyor,Line C,Morning,480,439,41,612,501,4,7.78,879,Material Shortage
+806,2/14/2026,M05,Conveyor,Line C,Evening,480,432,48,592,484,5,7.41,853,Changeover
+807,2/14/2026,M05,Conveyor,Line C,Night,480,473,7,550,425,6,8.11,793,None
+808,2/14/2026,M06,Assembly Machine,Line C,Morning,480,479,1,420,365,6,16.08,1485,None
+809,2/14/2026,M06,Assembly Machine,Line C,Evening,480,469,11,400,370,6,16.8,1383,None
+810,2/14/2026,M06,Assembly Machine,Line C,Night,480,471,9,390,338,8,17.2,1272,None
+811,2/15/2026,M01,Sewing Machine,Line A,Morning,480,417,63,508,379,4,10.95,1779,Material Shortage
+812,2/15/2026,M01,Sewing Machine,Line A,Evening,480,428,52,489,370,4,11.55,1664,Planned Maintenance
+813,2/15/2026,M01,Sewing Machine,Line A,Night,480,471,9,448,394,7,12.55,1594,None
+814,2/15/2026,M02,Sewing Machine,Line A,Morning,480,411,69,495,358,6,10.39,1702,Material Shortage
+815,2/15/2026,M02,Sewing Machine,Line A,Evening,480,475,5,466,392,6,12.22,1656,None
+816,2/15/2026,M02,Sewing Machine,Line A,Night,480,429,51,433,341,5,11.64,1619,Operator Delay
+817,2/15/2026,M03,Molding Machine,Line B,Morning,480,451,29,359,307,7,23.13,1276,Material Shortage
+818,2/15/2026,M03,Molding Machine,Line B,Evening,480,416,64,326,244,4,21.42,1122,Electrical Fault
+819,2/15/2026,M03,Molding Machine,Line B,Night,480,479,1,314,264,7,23.82,1103,None
+820,2/15/2026,M04,Molding Machine,Line B,Morning,480,377,103,320,225,5,19.77,1151,Mechanical Failure
+821,2/15/2026,M04,Molding Machine,Line B,Evening,480,458,22,307,252,5,21.18,1141,Changeover
+822,2/15/2026,M04,Molding Machine,Line B,Night,480,478,2,292,258,8,21.21,1032,None
+823,2/15/2026,M05,Conveyor,Line C,Morning,480,362,118,603,386,6,6.17,856,Mechanical Failure
+824,2/15/2026,M05,Conveyor,Line C,Evening,480,429,51,568,460,5,6.75,865,Changeover
+825,2/15/2026,M05,Conveyor,Line C,Night,480,474,6,555,436,4,8.53,803,None
+826,2/15/2026,M06,Assembly Machine,Line C,Morning,480,369,111,416,268,5,14.21,1278,Mechanical Failure
+827,2/15/2026,M06,Assembly Machine,Line C,Evening,480,472,8,390,325,6,17.27,1355,None
+828,2/15/2026,M06,Assembly Machine,Line C,Night,480,454,26,387,287,7,15.67,1277,Operator Delay
+829,2/16/2026,M01,Sewing Machine,Line A,Morning,480,433,47,531,451,4,11.65,1852,Material Shortage
+830,2/16/2026,M01,Sewing Machine,Line A,Evening,480,478,2,492,415,5,13.21,1749,None
+831,2/16/2026,M01,Sewing Machine,Line A,Night,480,436,44,468,358,7,12.32,1652,Quality Check
+832,2/16/2026,M02,Sewing Machine,Line A,Morning,480,421,59,503,367,6,10.91,1689,Material Shortage
+833,2/16/2026,M02,Sewing Machine,Line A,Evening,480,475,5,480,415,7,12.82,1619,None
+834,2/16/2026,M02,Sewing Machine,Line A,Night,480,415,65,451,302,8,11.67,1563,Mechanical Failure
+835,2/16/2026,M03,Molding Machine,Line B,Morning,480,472,8,353,326,4,23.8,1228,None
+836,2/16/2026,M03,Molding Machine,Line B,Evening,480,451,29,341,288,6,23.04,1230,Changeover
+837,2/16/2026,M03,Molding Machine,Line B,Night,480,354,126,336,187,4,18.01,1050,Mechanical Failure
+838,2/16/2026,M04,Molding Machine,Line B,Morning,480,399,81,340,248,4,18.35,1096,Electrical Fault
+839,2/16/2026,M04,Molding Machine,Line B,Evening,480,434,46,317,254,5,19.74,1113,Changeover
+840,2/16/2026,M04,Molding Machine,Line B,Night,480,385,95,314,191,5,17.21,993,Electrical Fault
+841,2/16/2026,M05,Conveyor,Line C,Morning,480,473,7,631,609,4,8.18,891,None
+842,2/16/2026,M05,Conveyor,Line C,Evening,480,476,4,594,526,4,7.9,885,None
+843,2/16/2026,M05,Conveyor,Line C,Night,480,449,31,574,437,5,7.53,813,Operator Delay
+844,2/16/2026,M06,Assembly Machine,Line C,Morning,480,440,40,429,348,5,16.42,1439,Material Shortage
+845,2/16/2026,M06,Assembly Machine,Line C,Evening,480,442,38,425,333,5,15.09,1401,Planned Maintenance
+846,2/16/2026,M06,Assembly Machine,Line C,Night,480,448,32,399,285,4,15.5,1282,Material Shortage
+847,2/17/2026,M01,Sewing Machine,Line A,Morning,480,470,10,514,463,4,12.73,1851,None
+848,2/17/2026,M01,Sewing Machine,Line A,Evening,480,455,25,505,370,5,13.23,1694,Material Shortage
+849,2/17/2026,M01,Sewing Machine,Line A,Night,480,472,8,486,379,5,13.34,1623,None
+850,2/17/2026,M02,Sewing Machine,Line A,Morning,480,394,86,503,335,6,11.06,1665,Mechanical Failure
+851,2/17/2026,M02,Sewing Machine,Line A,Evening,480,479,1,471,392,5,13.13,1639,None
+852,2/17/2026,M02,Sewing Machine,Line A,Night,480,432,48,462,335,8,11.98,1446,Mechanical Failure
+853,2/17/2026,M03,Molding Machine,Line B,Morning,480,478,2,352,342,6,24.71,1269,None
+854,2/17/2026,M03,Molding Machine,Line B,Evening,480,427,53,347,276,4,22.46,1169,Changeover
+855,2/17/2026,M03,Molding Machine,Line B,Night,480,468,12,335,292,5,23.22,1102,None
+856,2/17/2026,M04,Molding Machine,Line B,Morning,480,460,20,350,311,10,21.13,1152,Quality Check
+857,2/17/2026,M04,Molding Machine,Line B,Evening,480,456,24,330,294,5,20.8,1112,Changeover
+858,2/17/2026,M04,Molding Machine,Line B,Night,480,478,2,306,272,5,23.97,1055,None
+859,2/17/2026,M05,Conveyor,Line C,Morning,480,409,71,614,459,6,6.9,846,Mechanical Failure
+860,2/17/2026,M05,Conveyor,Line C,Evening,480,456,24,606,510,4,8.13,889,Changeover
+861,2/17/2026,M05,Conveyor,Line C,Night,480,418,62,549,403,5,6.59,809,Material Shortage
+862,2/17/2026,M06,Assembly Machine,Line C,Morning,480,455,25,431,381,6,15.76,1438,Operator Delay
+863,2/17/2026,M06,Assembly Machine,Line C,Evening,480,447,33,407,297,4,16.24,1352,Material Shortage
+864,2/17/2026,M06,Assembly Machine,Line C,Night,480,469,11,389,313,5,16.51,1296,None
+865,2/18/2026,M01,Sewing Machine,Line A,Morning,480,473,7,518,447,6,13.44,1829,None
+866,2/18/2026,M01,Sewing Machine,Line A,Evening,480,470,10,490,402,5,13.61,1671,None
+867,2/18/2026,M01,Sewing Machine,Line A,Night,480,472,8,483,414,5,13.69,1614,None
+868,2/18/2026,M02,Sewing Machine,Line A,Morning,480,408,72,493,347,5,10.51,1703,Material Shortage
+869,2/18/2026,M02,Sewing Machine,Line A,Evening,480,445,35,491,378,5,12.05,1724,Planned Maintenance
+870,2/18/2026,M02,Sewing Machine,Line A,Night,480,360,120,454,260,5,9.3,1432,Mechanical Failure
+871,2/18/2026,M03,Molding Machine,Line B,Morning,480,469,11,350,317,5,22.86,1285,None
+872,2/18/2026,M03,Molding Machine,Line B,Evening,480,387,93,345,222,4,19.05,1043,Electrical Fault
+873,2/18/2026,M03,Molding Machine,Line B,Night,480,480,0,320,276,7,24.51,1103,None
+874,2/18/2026,M04,Molding Machine,Line B,Morning,480,442,38,339,290,5,19.54,1155,Material Shortage
+875,2/18/2026,M04,Molding Machine,Line B,Evening,480,479,1,333,290,7,23.16,1133,None
+876,2/18/2026,M04,Molding Machine,Line B,Night,480,469,11,315,262,5,22.41,1102,None
+877,2/18/2026,M05,Conveyor,Line C,Morning,480,478,2,631,586,4,7.69,927,None
+878,2/18/2026,M05,Conveyor,Line C,Evening,480,425,55,601,468,4,7.39,869,Material Shortage
+879,2/18/2026,M05,Conveyor,Line C,Night,480,416,64,550,408,5,7.39,799,Planned Maintenance
+880,2/18/2026,M06,Assembly Machine,Line C,Morning,480,449,31,428,369,4,16.66,1445,Planned Maintenance
+881,2/18/2026,M06,Assembly Machine,Line C,Evening,480,425,55,423,310,8,16.34,1226,Mechanical Failure
+882,2/18/2026,M06,Assembly Machine,Line C,Night,480,445,35,383,302,7,14.96,1337,Changeover
+883,2/19/2026,M01,Sewing Machine,Line A,Morning,480,480,0,526,517,5,12.56,1818,None
+884,2/19/2026,M01,Sewing Machine,Line A,Evening,480,468,12,500,435,6,13.09,1766,None
+885,2/19/2026,M01,Sewing Machine,Line A,Night,480,480,0,472,373,5,13.33,1590,None
+886,2/19/2026,M02,Sewing Machine,Line A,Morning,480,451,29,485,366,5,12.14,1794,Material Shortage
+887,2/19/2026,M02,Sewing Machine,Line A,Evening,480,473,7,482,432,7,12.99,1636,None
+888,2/19/2026,M02,Sewing Machine,Line A,Night,480,426,54,466,335,10,11.3,1496,Mechanical Failure
+889,2/19/2026,M03,Molding Machine,Line B,Morning,480,467,13,366,343,8,23.67,1230,Quality Check
+890,2/19/2026,M03,Molding Machine,Line B,Evening,480,474,6,337,294,6,25.2,1219,None
+891,2/19/2026,M03,Molding Machine,Line B,Night,480,448,32,318,237,4,23.77,1056,Electrical Fault
+892,2/19/2026,M04,Molding Machine,Line B,Morning,480,438,42,332,285,5,21.01,1191,Operator Delay
+893,2/19/2026,M04,Molding Machine,Line B,Evening,480,465,15,322,289,6,22.21,1138,Operator Delay
+894,2/19/2026,M04,Molding Machine,Line B,Night,480,471,9,306,253,7,21.93,1035,None
+895,2/19/2026,M05,Conveyor,Line C,Morning,480,456,24,609,478,4,7.97,879,Material Shortage
+896,2/19/2026,M05,Conveyor,Line C,Evening,480,453,27,611,501,3,8,887,Planned Maintenance
+897,2/19/2026,M05,Conveyor,Line C,Night,480,353,127,560,329,5,6.43,789,Mechanical Failure
+898,2/19/2026,M06,Assembly Machine,Line C,Morning,480,470,10,426,409,7,16.75,1467,None
+899,2/19/2026,M06,Assembly Machine,Line C,Evening,480,471,9,408,351,4,16.87,1423,None
+900,2/19/2026,M06,Assembly Machine,Line C,Night,480,475,5,399,315,6,17.64,1273,None
+901,2/20/2026,M01,Sewing Machine,Line A,Morning,480,452,28,519,457,7,13.17,1834,Quality Check
+902,2/20/2026,M01,Sewing Machine,Line A,Evening,480,472,8,494,420,5,13.68,1761,None
+903,2/20/2026,M01,Sewing Machine,Line A,Night,480,474,6,471,374,5,12.51,1609,None
+904,2/20/2026,M02,Sewing Machine,Line A,Morning,480,412,68,499,367,8,11,1648,Mechanical Failure
+905,2/20/2026,M02,Sewing Machine,Line A,Evening,480,422,58,467,383,5,11.26,1688,Planned Maintenance
+906,2/20/2026,M02,Sewing Machine,Line A,Night,480,480,0,464,402,6,12.72,1567,None
+907,2/20/2026,M03,Molding Machine,Line B,Morning,480,474,6,359,315,6,22.76,1262,None
+908,2/20/2026,M03,Molding Machine,Line B,Evening,480,461,19,337,290,6,23.65,1191,Material Shortage
+909,2/20/2026,M03,Molding Machine,Line B,Night,480,471,9,325,258,5,24.78,1135,None
+910,2/20/2026,M04,Molding Machine,Line B,Morning,480,432,48,337,261,6,21.44,1149,Changeover
+911,2/20/2026,M04,Molding Machine,Line B,Evening,480,403,77,318,206,4,18.63,1081,Electrical Fault
+912,2/20/2026,M04,Molding Machine,Line B,Night,480,381,99,315,202,6,18.39,978,Electrical Fault
+913,2/20/2026,M05,Conveyor,Line C,Morning,480,475,5,633,598,5,8.54,889,None
+914,2/20/2026,M05,Conveyor,Line C,Evening,480,473,7,597,487,3,8.33,883,None
+915,2/20/2026,M05,Conveyor,Line C,Night,480,475,5,574,486,7,8.17,810,None
+916,2/20/2026,M06,Assembly Machine,Line C,Morning,480,448,32,441,373,7,14.94,1402,Changeover
+917,2/20/2026,M06,Assembly Machine,Line C,Evening,480,469,11,422,356,6,16.81,1433,None
+918,2/20/2026,M06,Assembly Machine,Line C,Night,480,450,30,396,329,6,16.71,1277,Planned Maintenance
+919,2/21/2026,M01,Sewing Machine,Line A,Morning,480,434,46,512,414,6,11.5,1691,Electrical Fault
+920,2/21/2026,M01,Sewing Machine,Line A,Evening,480,477,3,477,409,5,12.68,1747,None
+921,2/21/2026,M01,Sewing Machine,Line A,Night,480,433,47,460,353,5,11.5,1600,Electrical Fault
+922,2/21/2026,M02,Sewing Machine,Line A,Morning,480,439,41,481,381,6,11.88,1782,Planned Maintenance
+923,2/21/2026,M02,Sewing Machine,Line A,Evening,480,445,35,460,353,5,11.89,1657,Operator Delay
+924,2/21/2026,M02,Sewing Machine,Line A,Night,480,474,6,449,398,8,12.29,1544,None
+925,2/21/2026,M03,Molding Machine,Line B,Morning,480,451,29,350,305,7,23.52,1255,Operator Delay
+926,2/21/2026,M03,Molding Machine,Line B,Evening,480,398,82,327,213,6,20.05,1108,Mechanical Failure
+927,2/21/2026,M03,Molding Machine,Line B,Night,480,470,10,318,280,7,22.95,1109,None
+928,2/21/2026,M04,Molding Machine,Line B,Morning,480,469,11,320,295,7,22.53,1170,None
+929,2/21/2026,M04,Molding Machine,Line B,Evening,480,408,72,322,227,5,20.18,1056,Electrical Fault
+930,2/21/2026,M04,Molding Machine,Line B,Night,480,470,10,304,248,5,22.81,1056,None
+931,2/21/2026,M05,Conveyor,Line C,Morning,480,420,60,614,463,3,7.45,875,Material Shortage
+932,2/21/2026,M05,Conveyor,Line C,Evening,480,412,68,571,413,3,6.89,858,Material Shortage
+933,2/21/2026,M05,Conveyor,Line C,Night,480,447,33,541,449,6,7.98,807,Quality Check
+934,2/21/2026,M06,Assembly Machine,Line C,Morning,480,474,6,415,366,5,17.09,1432,None
+935,2/21/2026,M06,Assembly Machine,Line C,Evening,480,468,12,391,360,6,17.81,1402,None
+936,2/21/2026,M06,Assembly Machine,Line C,Night,480,443,37,369,271,6,15.54,1350,Material Shortage
+937,2/22/2026,M01,Sewing Machine,Line A,Morning,480,454,26,498,452,5,12.99,1823,Changeover
+938,2/22/2026,M01,Sewing Machine,Line A,Evening,480,406,74,476,347,4,10.35,1706,Material Shortage
+939,2/22/2026,M01,Sewing Machine,Line A,Night,480,385,95,464,302,5,10.95,1495,Electrical Fault
+940,2/22/2026,M02,Sewing Machine,Line A,Morning,480,452,28,494,409,7,11.17,1769,Operator Delay
+941,2/22/2026,M02,Sewing Machine,Line A,Evening,480,414,66,475,364,6,11.6,1640,Planned Maintenance
+942,2/22/2026,M02,Sewing Machine,Line A,Night,480,474,6,438,339,5,12.37,1599,None
+943,2/22/2026,M03,Molding Machine,Line B,Morning,480,478,2,349,343,6,24.88,1254,None
+944,2/22/2026,M03,Molding Machine,Line B,Evening,480,424,56,337,246,5,19.95,1187,Electrical Fault
+945,2/22/2026,M03,Molding Machine,Line B,Night,480,474,6,312,245,5,22.89,1146,None
+946,2/22/2026,M04,Molding Machine,Line B,Morning,480,421,59,320,269,4,21.11,1175,Planned Maintenance
+947,2/22/2026,M04,Molding Machine,Line B,Evening,480,412,68,311,249,4,20.26,1123,Planned Maintenance
+948,2/22/2026,M04,Molding Machine,Line B,Night,480,406,74,308,219,6,19.4,1059,Material Shortage
+949,2/22/2026,M05,Conveyor,Line C,Morning,480,464,16,588,515,5,7.68,890,Operator Delay
+950,2/22/2026,M05,Conveyor,Line C,Evening,480,477,3,570,486,3,7.84,887,None
+951,2/22/2026,M05,Conveyor,Line C,Night,480,479,1,540,482,7,8.02,788,None
+952,2/22/2026,M06,Assembly Machine,Line C,Morning,480,480,0,410,371,4,16.96,1476,None
+953,2/22/2026,M06,Assembly Machine,Line C,Evening,480,480,0,404,349,4,17.47,1340,None
+954,2/22/2026,M06,Assembly Machine,Line C,Night,480,478,2,381,304,5,15.98,1346,None
+955,2/23/2026,M01,Sewing Machine,Line A,Morning,480,480,0,516,473,4,12.59,1750,None
+956,2/23/2026,M01,Sewing Machine,Line A,Evening,480,427,53,496,401,4,11.06,1776,Changeover
+957,2/23/2026,M01,Sewing Machine,Line A,Night,480,472,8,466,380,6,12.12,1665,None
+958,2/23/2026,M02,Sewing Machine,Line A,Morning,480,434,46,510,419,6,11.88,1777,Planned Maintenance
+959,2/23/2026,M02,Sewing Machine,Line A,Evening,480,476,4,483,450,7,12.01,1644,None
+960,2/23/2026,M02,Sewing Machine,Line A,Night,480,393,87,445,272,5,10.99,1475,Electrical Fault
+961,2/23/2026,M03,Molding Machine,Line B,Morning,480,479,1,355,337,6,24.12,1252,None
+962,2/23/2026,M03,Molding Machine,Line B,Evening,480,454,26,346,262,5,21.66,1054,Electrical Fault
+963,2/23/2026,M03,Molding Machine,Line B,Night,480,425,55,318,251,6,21.54,1098,Changeover
+964,2/23/2026,M04,Molding Machine,Line B,Morning,480,422,58,348,282,7,19.11,1109,Electrical Fault
+965,2/23/2026,M04,Molding Machine,Line B,Evening,480,426,54,331,238,6,21.54,1029,Mechanical Failure
+966,2/23/2026,M04,Molding Machine,Line B,Night,480,465,15,318,276,8,22.14,1057,Quality Check
+967,2/23/2026,M05,Conveyor,Line C,Morning,480,475,5,623,531,3,7.49,905,None
+968,2/23/2026,M05,Conveyor,Line C,Evening,480,475,5,587,547,5,7.76,881,None
+969,2/23/2026,M05,Conveyor,Line C,Night,480,421,59,559,421,5,7.19,816,Planned Maintenance
+970,2/23/2026,M06,Assembly Machine,Line C,Morning,480,473,7,418,367,6,16.24,1394,None
+971,2/23/2026,M06,Assembly Machine,Line C,Evening,480,446,34,404,322,5,16.91,1425,Changeover
+972,2/23/2026,M06,Assembly Machine,Line C,Night,480,434,46,384,278,5,14.81,1349,Material Shortage
+973,2/24/2026,M01,Sewing Machine,Line A,Morning,480,431,49,524,398,4,11.48,1760,Electrical Fault
+974,2/24/2026,M01,Sewing Machine,Line A,Evening,480,479,1,498,447,5,13.51,1737,None
+975,2/24/2026,M01,Sewing Machine,Line A,Night,480,474,6,486,416,5,13.35,1636,None
+976,2/24/2026,M02,Sewing Machine,Line A,Morning,480,470,10,509,470,5,11.64,1721,None
+977,2/24/2026,M02,Sewing Machine,Line A,Evening,480,360,120,488,281,4,10.2,1639,Mechanical Failure
+978,2/24/2026,M02,Sewing Machine,Line A,Night,480,433,47,443,333,7,11.06,1598,Planned Maintenance
+979,2/24/2026,M03,Molding Machine,Line B,Morning,480,477,3,353,321,6,22.55,1241,None
+980,2/24/2026,M03,Molding Machine,Line B,Evening,480,433,47,338,251,4,22.85,1181,Material Shortage
+981,2/24/2026,M03,Molding Machine,Line B,Night,480,432,48,332,227,5,21.32,1123,Material Shortage
+982,2/24/2026,M04,Molding Machine,Line B,Morning,480,426,54,349,277,4,19.92,1187,Planned Maintenance
+983,2/24/2026,M04,Molding Machine,Line B,Evening,480,474,6,319,298,5,22.89,1089,None
+984,2/24/2026,M04,Molding Machine,Line B,Night,480,468,12,305,248,5,23.02,1036,None
+985,2/24/2026,M05,Conveyor,Line C,Morning,480,457,23,625,563,4,7.35,902,Changeover
+986,2/24/2026,M05,Conveyor,Line C,Evening,480,394,86,605,397,5,6.45,801,Mechanical Failure
+987,2/24/2026,M05,Conveyor,Line C,Night,480,434,46,558,402,6,7.57,820,Material Shortage
+988,2/24/2026,M06,Assembly Machine,Line C,Morning,480,478,2,423,410,6,18.21,1420,None
+989,2/24/2026,M06,Assembly Machine,Line C,Evening,480,370,110,413,269,7,13.73,1293,Mechanical Failure
+990,2/24/2026,M06,Assembly Machine,Line C,Night,480,416,64,394,275,7,16.33,1244,Mechanical Failure
+991,2/25/2026,M01,Sewing Machine,Line A,Morning,480,409,71,520,390,5,11.37,1772,Material Shortage
+992,2/25/2026,M01,Sewing Machine,Line A,Evening,480,471,9,497,458,6,12.58,1701,None
+993,2/25/2026,M01,Sewing Machine,Line A,Night,480,473,7,478,401,5,12.82,1618,None
+994,2/25/2026,M02,Sewing Machine,Line A,Morning,480,457,23,499,448,11,12.34,1699,Quality Check
+995,2/25/2026,M02,Sewing Machine,Line A,Evening,480,388,92,492,320,8,11.5,1585,Mechanical Failure
+996,2/25/2026,M02,Sewing Machine,Line A,Night,480,427,53,467,372,7,11.43,1594,Changeover
+997,2/25/2026,M03,Molding Machine,Line B,Morning,480,417,63,351,287,6,22.5,1281,Planned Maintenance
+998,2/25/2026,M03,Molding Machine,Line B,Evening,480,475,5,354,313,6,22.53,1235,None
+999,2/25/2026,M03,Molding Machine,Line B,Night,480,475,5,336,261,5,25.47,1112,None
+1000,2/25/2026,M04,Molding Machine,Line B,Morning,480,461,19,331,299,5,21.93,1164,Material Shortage
+1001,2/25/2026,M04,Molding Machine,Line B,Evening,480,480,0,329,300,6,22.37,1116,None
+1002,2/25/2026,M04,Molding Machine,Line B,Night,480,476,4,310,271,8,24.02,1044,None
+1003,2/25/2026,M05,Conveyor,Line C,Morning,480,363,117,615,371,5,6.5,881,Mechanical Failure
+1004,2/25/2026,M05,Conveyor,Line C,Evening,480,449,31,593,493,3,7.74,889,Operator Delay
+1005,2/25/2026,M05,Conveyor,Line C,Night,480,474,6,579,459,4,7.52,828,None
+1006,2/25/2026,M06,Assembly Machine,Line C,Morning,480,351,129,439,278,5,12.46,1326,Mechanical Failure
+1007,2/25/2026,M06,Assembly Machine,Line C,Evening,480,476,4,425,360,7,16.69,1365,None
+1008,2/25/2026,M06,Assembly Machine,Line C,Night,480,478,2,395,353,7,17.06,1333,None
+1009,2/26/2026,M01,Sewing Machine,Line A,Morning,480,477,3,533,469,6,13.6,1828,None
+1010,2/26/2026,M01,Sewing Machine,Line A,Evening,480,409,71,495,361,5,11.58,1706,Material Shortage
+1011,2/26/2026,M01,Sewing Machine,Line A,Night,480,432,48,466,330,6,11.88,1578,Quality Check
+1012,2/26/2026,M02,Sewing Machine,Line A,Morning,480,478,2,499,430,5,11.95,1725,None
+1013,2/26/2026,M02,Sewing Machine,Line A,Evening,480,472,8,484,451,7,12.02,1663,None
+1014,2/26/2026,M02,Sewing Machine,Line A,Night,480,475,5,467,412,8,12.4,1608,None
+1015,2/26/2026,M03,Molding Machine,Line B,Morning,480,426,54,356,307,5,21.01,1213,Changeover
+1016,2/26/2026,M03,Molding Machine,Line B,Evening,480,399,81,349,265,6,20.03,1217,Planned Maintenance
+1017,2/26/2026,M03,Molding Machine,Line B,Night,480,479,1,334,279,5,23.81,1156,None
+1018,2/26/2026,M04,Molding Machine,Line B,Morning,480,394,86,344,261,6,18.65,1147,Mechanical Failure
+1019,2/26/2026,M04,Molding Machine,Line B,Evening,480,475,5,320,279,5,21.37,1122,None
+1020,2/26/2026,M04,Molding Machine,Line B,Night,480,468,12,308,262,5,22.38,1062,None
+1021,2/26/2026,M05,Conveyor,Line C,Morning,480,476,4,615,560,5,8.49,924,None
+1022,2/26/2026,M05,Conveyor,Line C,Evening,480,427,53,600,470,4,7.27,888,Planned Maintenance
+1023,2/26/2026,M05,Conveyor,Line C,Night,480,475,5,562,441,5,8.07,840,None
+1024,2/26/2026,M06,Assembly Machine,Line C,Morning,480,396,84,437,329,4,14.67,1356,Electrical Fault
+1025,2/26/2026,M06,Assembly Machine,Line C,Evening,480,435,45,404,329,4,15.46,1354,Operator Delay
+1026,2/26/2026,M06,Assembly Machine,Line C,Night,480,470,10,402,349,7,15.78,1337,None
+1027,2/27/2026,M01,Sewing Machine,Line A,Morning,480,395,85,533,349,4,11.42,1636,Electrical Fault
+1028,2/27/2026,M01,Sewing Machine,Line A,Evening,480,469,11,485,405,4,12.51,1677,None
+1029,2/27/2026,M01,Sewing Machine,Line A,Night,480,469,11,460,377,5,12.66,1667,None
+1030,2/27/2026,M02,Sewing Machine,Line A,Morning,480,470,10,488,461,7,12.1,1773,None
+1031,2/27/2026,M02,Sewing Machine,Line A,Evening,480,475,5,467,435,6,11.63,1688,None
+1032,2/27/2026,M02,Sewing Machine,Line A,Night,480,413,67,462,305,6,10.6,1579,Material Shortage
+1033,2/27/2026,M03,Molding Machine,Line B,Morning,480,470,10,364,322,5,24.64,1287,None
+1034,2/27/2026,M03,Molding Machine,Line B,Evening,480,471,9,342,283,5,24.69,1187,None
+1035,2/27/2026,M03,Molding Machine,Line B,Night,480,449,31,320,245,5,23.64,1139,Quality Check
+1036,2/27/2026,M04,Molding Machine,Line B,Morning,480,468,12,331,302,6,23.14,1175,None
+1037,2/27/2026,M04,Molding Machine,Line B,Evening,480,474,6,331,278,5,23.24,1135,None
+1038,2/27/2026,M04,Molding Machine,Line B,Night,480,403,77,302,205,6,19.23,977,Mechanical Failure
+1039,2/27/2026,M05,Conveyor,Line C,Morning,480,470,10,602,526,5,7.76,894,None
+1040,2/27/2026,M05,Conveyor,Line C,Evening,480,442,38,609,518,5,7.83,847,Changeover
+1041,2/27/2026,M05,Conveyor,Line C,Night,480,475,5,570,448,5,8.04,797,None
+1042,2/27/2026,M06,Assembly Machine,Line C,Morning,480,476,4,434,412,6,16.71,1407,None
+1043,2/27/2026,M06,Assembly Machine,Line C,Evening,480,448,32,423,347,5,15.18,1395,Changeover
+1044,2/27/2026,M06,Assembly Machine,Line C,Night,480,476,4,386,301,7,16.51,1289,None
+1045,2/28/2026,M01,Sewing Machine,Line A,Morning,480,417,63,495,386,8,10.8,1742,Mechanical Failure
+1046,2/28/2026,M01,Sewing Machine,Line A,Evening,480,477,3,472,392,4,13.34,1677,None
+1047,2/28/2026,M01,Sewing Machine,Line A,Night,480,364,116,462,263,4,9.89,1503,Mechanical Failure
+1048,2/28/2026,M02,Sewing Machine,Line A,Morning,480,432,48,472,415,5,11.51,1711,Changeover
+1049,2/28/2026,M02,Sewing Machine,Line A,Evening,480,479,1,480,440,6,12.05,1613,None
+1050,2/28/2026,M02,Sewing Machine,Line A,Night,480,447,33,440,346,5,11.43,1537,Material Shortage
+1051,2/28/2026,M03,Molding Machine,Line B,Morning,480,409,71,342,234,5,19.95,1216,Material Shortage
+1052,2/28/2026,M03,Molding Machine,Line B,Evening,480,474,6,337,293,6,25.18,1229,None
+1053,2/28/2026,M03,Molding Machine,Line B,Night,480,391,89,310,199,4,18.94,1110,Planned Maintenance
+1054,2/28/2026,M04,Molding Machine,Line B,Morning,480,439,41,332,276,5,20.45,1178,Changeover
+1055,2/28/2026,M04,Molding Machine,Line B,Evening,480,447,33,317,273,6,21.92,1128,Operator Delay
+1056,2/28/2026,M04,Molding Machine,Line B,Night,480,378,102,294,184,7,18.04,1012,Mechanical Failure
+1057,2/28/2026,M05,Conveyor,Line C,Morning,480,367,113,595,402,5,6.72,838,Mechanical Failure
+1058,2/28/2026,M05,Conveyor,Line C,Evening,480,416,64,569,448,4,7.31,844,Planned Maintenance
+1059,2/28/2026,M05,Conveyor,Line C,Night,480,474,6,556,456,6,7.76,791,None
+1060,2/28/2026,M06,Assembly Machine,Line C,Morning,480,448,32,418,343,6,15.12,1481,Changeover
+1061,2/28/2026,M06,Assembly Machine,Line C,Evening,480,472,8,404,360,6,16.69,1337,None
+1062,2/28/2026,M06,Assembly Machine,Line C,Night,480,469,11,385,333,6,16.64,1344,None
+1063,3/1/2026,M01,Sewing Machine,Line A,Morning,480,411,69,512,371,6,12.38,1691,Mechanical Failure
+1064,3/1/2026,M01,Sewing Machine,Line A,Evening,480,422,58,470,327,5,11,1566,Electrical Fault
+1065,3/1/2026,M01,Sewing Machine,Line A,Night,480,415,65,451,349,6,10.89,1649,Planned Maintenance
+1066,3/1/2026,M02,Sewing Machine,Line A,Morning,480,479,1,480,435,5,12.68,1680,None
+1067,3/1/2026,M02,Sewing Machine,Line A,Evening,480,429,51,459,341,6,11.21,1635,Material Shortage
+1068,3/1/2026,M02,Sewing Machine,Line A,Night,480,458,22,430,341,5,12.88,1592,Changeover
+1069,3/1/2026,M03,Molding Machine,Line B,Morning,480,468,12,346,310,6,23.11,1235,None
+1070,3/1/2026,M03,Molding Machine,Line B,Evening,480,459,21,339,276,5,24.58,1202,Material Shortage
+1071,3/1/2026,M03,Molding Machine,Line B,Night,480,478,2,313,270,5,25.31,1147,None
+1072,3/1/2026,M04,Molding Machine,Line B,Morning,480,477,3,322,310,6,22.99,1204,None
+1073,3/1/2026,M04,Molding Machine,Line B,Evening,480,415,65,324,242,6,21.01,1152,Material Shortage
+1074,3/1/2026,M04,Molding Machine,Line B,Night,480,456,24,292,249,7,20.72,1091,Operator Delay
+1075,3/1/2026,M05,Conveyor,Line C,Morning,480,466,14,599,552,8,7.57,894,Quality Check
+1076,3/1/2026,M05,Conveyor,Line C,Evening,480,477,3,575,535,5,7.49,878,None
+1077,3/1/2026,M05,Conveyor,Line C,Night,480,421,59,556,385,5,6.64,843,Changeover
+1078,3/1/2026,M06,Assembly Machine,Line C,Morning,480,477,3,412,399,5,16.27,1426,None
+1079,3/1/2026,M06,Assembly Machine,Line C,Evening,480,425,55,409,337,4,16,1374,Planned Maintenance
+1080,3/1/2026,M06,Assembly Machine,Line C,Night,480,475,5,368,293,5,16.88,1337,None
