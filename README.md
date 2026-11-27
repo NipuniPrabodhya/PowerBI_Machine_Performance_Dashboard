@@ -32,7 +32,7 @@ Manufacturing operations rely on reliable performance indicators to identify pro
 
 ## 🖼️ Dashboard Preview
 
-Dashboard screenshots are available in the [`screenshots/`](./screenshots/dashboard_overview.png) folder.
+![Dashboard](screenshots/dashboard_overview.png)
 
 ## 🛠️ Tools & Technologies
 
