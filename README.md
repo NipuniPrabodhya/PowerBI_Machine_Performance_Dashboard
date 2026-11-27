@@ -32,9 +32,7 @@ Manufacturing operations rely on reliable performance indicators to identify pro
 
 ## 🖼️ Dashboard Preview
 
-Dashboard screenshots are available in the [`screenshots/`](./screenshots/) folder.
-
-> To display screenshots directly in this README, add Markdown image links using the **exact filenames** uploaded to that folder. Example: `![Dashboard Overview](screenshots/your-screenshot-filename.png)`.
+Dashboard screenshots are available in the [`screenshots/`](./screenshots/dashboard_overview.png) folder.
 
 ## 🛠️ Tools & Technologies
 
